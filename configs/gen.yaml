@@ -1,0 +1,27 @@
+seed: 42
+target_total: 600
+image_size: 1024
+
+task_counts:
+  T1: 100
+  T2: 100
+  T3: 100
+  T4: 100
+  T5: 100
+  T6: 100
+
+difficulty_weights:
+  1: 0.20
+  2: 0.20
+  3: 0.20
+  4: 0.20
+  5: 0.20
+
+controls:
+  unanswerable_per_task: 5
+  counterfactual_pairs: 25
+
+validation:
+  ocr_min_recall: 0.60
+  cv_max_difficulty: 2
+  audit_sample_size: 50
