@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 70, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge is calibrated from 0 to 300 RPM with major ticks every 50 units (divided into 5 smaller ticks of 10 RPM each), and the needle points to the second small tick past 50, which corresponds to 70 RPM.\"}\n```",
+  "parsed": {
+    "answer": 70,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge is calibrated from 0 to 300 RPM with major ticks every 50 units (divided into 5 smaller ticks of 10 RPM each), and the needle points to the second small tick past 50, which corresponds to 70 RPM."
+  },
+  "latency_s": 1.7560986999887973,
+  "cost_usd": 0.0005683999999999999,
+  "error": null
+}

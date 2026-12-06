@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 1,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Between the major ticks 0 and 10, there are 10 intervals, meaning each minor tick division represents 1 L/min.\"\n}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 0.95,
+    "brief_reasoning": "Between the major ticks 0 and 10, there are 10 intervals, meaning each minor tick division represents 1 L/min."
+  },
+  "latency_s": 3.383307700045407,
+  "cost_usd": 0.0005187,
+  "error": null
+}

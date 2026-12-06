@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"D\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge D reads approximately 9.5 out of 16 (around 59%), whereas A is around 445/500 (89%)? Wait, let me re-read A: max is 500, needle is at roughly 445 -> 89%. Gauge B: max 300, needle is at ~45 -> 15%. Gauge C: max 120, needle is at ~58 -> 48%. Gauge D: max 16, needle is at ~9.5 -> 59%. Let me check A again: 0 is at bottom, 500 is bottom-right? No, 0 is bottom, 100 left, 200 top-left, 300 top-right, 400 right, 500 bottom-right. The needle points right/down-right, around 440 mV out of 500 mV, which is 88%. Let me re-examine D: max 16, 0 is bottom, 8 is top, needle is past 8 towards 12, around 9.5-10 out of 16, which is ~60%. Gauge A is clearly higher fraction (around 88-89%). Let me correct: Answer is A.\"}\n```",
+  "parsed": {
+    "answer": "D",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge D reads approximately 9.5 out of 16 (around 59%), whereas A is around 445/500 (89%)? Wait, let me re-read A: max is 500, needle is at roughly 445 -> 89%. Gauge B: max 300, needle is at ~45 -> 15%. Gauge C: max 120, needle is at ~58 -> 48%. Gauge D: max 16, needle is at ~9.5 -> 59%. Let me check A again: 0 is at bottom, 500 is bottom-right? No, 0 is bottom, 100 left, 200 top-left, 300 top-right, 400 right, 500 bottom-right. The needle points right/down-right, around 440 mV out of 500 mV, which is 88%. Let me re-examine D: max 16, 0 is bottom, 8 is top, needle is past 8 towards 12, around 9.5-10 out of 16, which is ~60%. Gauge A is clearly higher fraction (around 88-89%). Let me correct: Answer is A."
+  },
+  "latency_s": 3.589861100073904,
+  "cost_usd": 0.0011649,
+  "error": null
+}

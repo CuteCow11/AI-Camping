@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle points near the 50 mark, far from the red zone which begins around 225.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle points near the 50 mark, far from the red zone which begins around 225."
+  },
+  "latency_s": 8.149979900103062,
+  "cost_usd": 0.0,
+  "error": null
+}

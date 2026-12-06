@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 20, \"confidence\": 0.98, \"brief_reasoning\": \"The needle is clearly pointing to the major tick mark representing 20 on the logarithmic scale (the first major division after 10 in the decade from 10 to 100).\"}\n```",
+  "parsed": {
+    "answer": 20,
+    "confidence": 0.98,
+    "brief_reasoning": "The needle is clearly pointing to the major tick mark representing 20 on the logarithmic scale (the first major division after 10 in the decade from 10 to 100)."
+  },
+  "latency_s": 1.8612784000579268,
+  "cost_usd": 0.0008571,
+  "error": null
+}

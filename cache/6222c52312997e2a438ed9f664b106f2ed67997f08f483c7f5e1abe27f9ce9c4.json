@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 90, \"confidence\": 0.95, \"brief_reasoning\": \"The inner red ring corresponds to km/h, and the needle is pointing precisely at the mark for 90 between 50 and 100.\"}\n```",
+  "parsed": {
+    "answer": 90,
+    "confidence": 0.95,
+    "brief_reasoning": "The inner red ring corresponds to km/h, and the needle is pointing precisely at the mark for 90 between 50 and 100."
+  },
+  "latency_s": 10.36238900013268,
+  "cost_usd": 0.0008404999999999999,
+  "error": null
+}

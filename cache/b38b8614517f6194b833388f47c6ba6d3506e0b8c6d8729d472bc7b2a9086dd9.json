@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 165,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge is calibrated in kPa, with major marks every 20 units (e.g., 140, 160) and 4 minor subdivisions between them, making each tick mark equal to 4 kPa. The needle points at the first tick mark past 160 kPa, indicating 165 kPa.\"\n}\n```",
+  "parsed": {
+    "answer": 165,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge is calibrated in kPa, with major marks every 20 units (e.g., 140, 160) and 4 minor subdivisions between them, making each tick mark equal to 4 kPa. The needle points at the first tick mark past 160 kPa, indicating 165 kPa."
+  },
+  "latency_s": 2.6372845999430865,
+  "cost_usd": 0.000954,
+  "error": null
+}

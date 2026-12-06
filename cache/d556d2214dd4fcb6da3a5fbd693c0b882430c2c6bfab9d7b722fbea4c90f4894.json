@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 78, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major markings every 10 units with 5 subdivisions, meaning each tick mark represents 2 PSI; the needle is pointing exactly at the fourth tick mark past 70, which corresponds to 78 PSI.\"}",
+  "parsed": {
+    "answer": 78,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major markings every 10 units with 5 subdivisions, meaning each tick mark represents 2 PSI; the needle is pointing exactly at the fourth tick mark past 70, which corresponds to 78 PSI."
+  },
+  "latency_s": 2.280549299903214,
+  "cost_usd": 0.0006765,
+  "error": null
+}

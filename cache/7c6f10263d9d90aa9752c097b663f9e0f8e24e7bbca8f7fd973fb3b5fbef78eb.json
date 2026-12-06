@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No gauge images were provided, so the initial and final readings cannot be obtained to compute the signed rate of change.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No gauge images were provided, so the initial and final readings cannot be obtained to compute the signed rate of change."
+  },
+  "latency_s": 2.1271832999773324,
+  "cost_usd": 0.0,
+  "error": null
+}

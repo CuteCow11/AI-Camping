@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle points to a value around 240, which falls inside the red zone starting above 200.\"}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle points to a value around 240, which falls inside the red zone starting above 200."
+  },
+  "latency_s": 1.279570700135082,
+  "cost_usd": 0.00048489999999999997,
+  "error": null
+}

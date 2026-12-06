@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge needle is clearly pointing into the red zone on the right side of the dial.\"}",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is clearly pointing into the red zone on the right side of the dial."
+  },
+  "latency_s": 6.6883173999376595,
+  "cost_usd": 0.00063125,
+  "error": null
+}

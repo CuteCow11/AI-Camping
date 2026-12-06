@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The gauge needle is pointing around a value of 32, which is located far from the red zone that starts around 70.\"\n}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing around a value of 32, which is located far from the red zone that starts around 70."
+  },
+  "latency_s": 5.454614100046456,
+  "cost_usd": 0.0008429999999999999,
+  "error": null
+}

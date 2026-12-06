@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The tip of the gauge needle clearly points into the red colored zone on the right side of the dial.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The tip of the gauge needle clearly points into the red colored zone on the right side of the dial."
+  },
+  "latency_s": 3.1127416999079287,
+  "cost_usd": 0.0008255,
+  "error": null
+}

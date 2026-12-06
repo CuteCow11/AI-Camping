@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 560, \"confidence\": 0.95, \"brief_reasoning\": \"The inner ring shows kPa with major tick marks every 200 units, and the needle is pointing to approximately 560 kPa.\"}\n```",
+  "parsed": {
+    "answer": 560,
+    "confidence": 0.95,
+    "brief_reasoning": "The inner ring shows kPa with major tick marks every 200 units, and the needle is pointing to approximately 560 kPa."
+  },
+  "latency_s": 7.21880429983139,
+  "cost_usd": 0.0005017999999999999,
+  "error": null
+}

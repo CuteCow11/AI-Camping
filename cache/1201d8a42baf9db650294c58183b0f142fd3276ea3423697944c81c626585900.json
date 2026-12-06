@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 3.7, \"confidence\": 0.9, \"brief_reasoning\": \"The inner ring shows bar measurements, and the needle is pointing just past 3.5, approximately at 3.7 bar.\"}\n```",
+  "parsed": {
+    "answer": 3.7,
+    "confidence": 0.9,
+    "brief_reasoning": "The inner ring shows bar measurements, and the needle is pointing just past 3.5, approximately at 3.7 bar."
+  },
+  "latency_s": 6.245958999963477,
+  "cost_usd": 0.0004943,
+  "error": null
+}

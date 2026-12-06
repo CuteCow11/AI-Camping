@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 800, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing to the second tick mark after 100 on a logarithmic scale, which corresponds to 800.\"}",
+  "parsed": {
+    "answer": 800,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing to the second tick mark after 100 on a logarithmic scale, which corresponds to 800."
+  },
+  "latency_s": 2.619272999931127,
+  "cost_usd": 0.0003715,
+  "error": null
+}

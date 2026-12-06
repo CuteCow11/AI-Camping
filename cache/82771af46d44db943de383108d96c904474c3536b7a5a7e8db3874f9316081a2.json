@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The major scale intervals are 40 (0, 40, 80, 120, 160, 200), and between 0 and 40 there are 20 subdivisions, making each minor tick equal to 2.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The major scale intervals are 40 (0, 40, 80, 120, 160, 200), and between 0 and 40 there are 20 subdivisions, making each minor tick equal to 2."
+  },
+  "latency_s": 5.169110699789599,
+  "cost_usd": 0.0005687,
+  "error": null
+}

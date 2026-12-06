@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 800, \"confidence\": 0.9, \"brief_reasoning\": \"The scale is logarithmic between 100 and 1000; the needle is pointing to the second major tick mark after 100, which corresponds to 800 on a standard logarithmic scale.\"}",
+  "parsed": {
+    "answer": 800,
+    "confidence": 0.9,
+    "brief_reasoning": "The scale is logarithmic between 100 and 1000; the needle is pointing to the second major tick mark after 100, which corresponds to 800 on a standard logarithmic scale."
+  },
+  "latency_s": 4.726770600071177,
+  "cost_usd": 0.0006739999999999999,
+  "error": null
+}

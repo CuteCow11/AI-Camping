@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"D\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge D's needle points to around 36 out of 80 L/min, which is roughly 45% of its max, higher than the fractional deflection of the other readable gauges.\"\n}\n```",
+  "parsed": {
+    "answer": "D",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge D's needle points to around 36 out of 80 L/min, which is roughly 45% of its max, higher than the fractional deflection of the other readable gauges."
+  },
+  "latency_s": 3.0374396999832243,
+  "cost_usd": 0.000558,
+  "error": null
+}

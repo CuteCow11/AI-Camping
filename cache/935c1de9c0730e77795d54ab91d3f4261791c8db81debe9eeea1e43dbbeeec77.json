@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle tip is occluded by a large circular graphic element, making it impossible to determine the exact value it is pointing to.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip is occluded by a large circular graphic element, making it impossible to determine the exact value it is pointing to."
+  },
+  "latency_s": 2.9148322998080403,
+  "cost_usd": 0.0012939999999999998,
+  "error": null
+}

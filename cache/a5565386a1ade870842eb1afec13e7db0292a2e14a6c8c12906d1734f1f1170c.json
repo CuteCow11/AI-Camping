@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 4.9, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to approximately 4.9 on the inner ring graduated in bar.\"}\n```",
+  "parsed": {
+    "answer": 4.9,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to approximately 4.9 on the inner ring graduated in bar."
+  },
+  "latency_s": 24.206479999935254,
+  "cost_usd": 0.0004718,
+  "error": null
+}

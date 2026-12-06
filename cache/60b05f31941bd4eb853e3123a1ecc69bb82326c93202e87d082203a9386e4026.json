@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 60, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring measures in kPa, and the needle is pointing directly at the 60 mark between 40 and 80.\"}\n```",
+  "parsed": {
+    "answer": 60,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures in kPa, and the needle is pointing directly at the 60 mark between 40 and 80."
+  },
+  "latency_s": 5.956713299965486,
+  "cost_usd": 0.0008273999999999999,
+  "error": null
+}

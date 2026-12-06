@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 12, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing to the mark slightly above 10 PSI, specifically at the second tick mark past 10 since each tick represents 1 PSI (10 major divisions between 0 and 10, each with 5 subdivisions? Let's check: between 0 and 10 there are 5 subdivisions, so each tick is 2 PSI. Thus 10 plus one tick is 12 PSI).\"}\n```",
+  "parsed": {
+    "answer": 12,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to the mark slightly above 10 PSI, specifically at the second tick mark past 10 since each tick represents 1 PSI (10 major divisions between 0 and 10, each with 5 subdivisions? Let's check: between 0 and 10 there are 5 subdivisions, so each tick is 2 PSI. Thus 10 plus one tick is 12 PSI)."
+  },
+  "latency_s": 2.418373900000006,
+  "cost_usd": 0.0006483999999999999,
+  "error": null
+}

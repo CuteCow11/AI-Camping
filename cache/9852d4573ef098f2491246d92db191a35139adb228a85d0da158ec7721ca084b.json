@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"20-30\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle tip points between the 20 and 30 major tick labels on the primary scale.\"}\n```",
+  "parsed": {
+    "answer": "20-30",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip points between the 20 and 30 major tick labels on the primary scale."
+  },
+  "latency_s": 8.510631300043315,
+  "cost_usd": 0.000488,
+  "error": null
+}

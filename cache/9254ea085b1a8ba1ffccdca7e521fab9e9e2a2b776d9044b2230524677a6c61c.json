@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 0.3, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing to the third tick mark after the 0.1 label on the logarithmic scale.\"}",
+  "parsed": {
+    "answer": 0.3,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing to the third tick mark after the 0.1 label on the logarithmic scale."
+  },
+  "latency_s": 3.9531403000000864,
+  "cost_usd": 0.0003625,
+  "error": null
+}

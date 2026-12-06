@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 122, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major ticks every 20 units with 10 subdivisions between them, making each small tick equal to 2 units, and the red needle points clearly to the first tick past 120.\"}\n```",
+  "parsed": {
+    "answer": 122,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major ticks every 20 units with 10 subdivisions between them, making each small tick equal to 2 units, and the red needle points clearly to the first tick past 120."
+  },
+  "latency_s": 4.411674299975857,
+  "cost_usd": 0.0005384,
+  "error": null
+}

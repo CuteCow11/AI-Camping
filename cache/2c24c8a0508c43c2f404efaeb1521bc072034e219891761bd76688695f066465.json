@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is clearly pointing into the red zone located between 90 and 100 PSI.\"}",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is clearly pointing into the red zone located between 90 and 100 PSI."
+  },
+  "latency_s": 3.742682700045407,
+  "cost_usd": 0.00036024999999999995,
+  "error": null
+}

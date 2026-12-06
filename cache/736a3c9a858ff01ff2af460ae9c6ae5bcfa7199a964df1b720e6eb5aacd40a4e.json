@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 68, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major markings every 10 units and minor markings every 2 units; the needle is pointing to the fourth minor tick mark past 60.\"}",
+  "parsed": {
+    "answer": 68,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major markings every 10 units and minor markings every 2 units; the needle is pointing to the fourth minor tick mark past 60."
+  },
+  "latency_s": 10.642151199979708,
+  "cost_usd": 0.0006554999999999999,
+  "error": null
+}

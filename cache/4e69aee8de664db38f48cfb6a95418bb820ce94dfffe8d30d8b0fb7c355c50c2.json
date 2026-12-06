@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 12.5, \"confidence\": 1.0, \"brief_reasoning\": \"The initial value at t=0 min is 100 RPM and the final value at t=2 min is 125 RPM, giving a rate of change of (125 - 100) / 2 = 12.5 RPM/min.\"}\n```",
+  "parsed": {
+    "answer": 12.5,
+    "confidence": 1.0,
+    "brief_reasoning": "The initial value at t=0 min is 100 RPM and the final value at t=2 min is 125 RPM, giving a rate of change of (125 - 100) / 2 = 12.5 RPM/min."
+  },
+  "latency_s": 4.479060399811715,
+  "cost_usd": 0.0009113,
+  "error": null
+}

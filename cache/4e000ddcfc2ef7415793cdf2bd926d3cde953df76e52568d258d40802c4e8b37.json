@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge is missing a needle tip entirely.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge is missing a needle tip entirely."
+  },
+  "latency_s": 1.4742904999293387,
+  "cost_usd": 0.00045049999999999995,
+  "error": null
+}

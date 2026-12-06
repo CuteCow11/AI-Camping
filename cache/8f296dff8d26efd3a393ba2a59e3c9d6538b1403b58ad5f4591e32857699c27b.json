@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 78, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major markings every 10 units with 5 subdivisions between them, meaning each tick mark represents 2 units; the needle is pointing at the fourth tick mark past 70.\"}",
+  "parsed": {
+    "answer": 78,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major markings every 10 units with 5 subdivisions between them, meaning each tick mark represents 2 units; the needle is pointing at the fourth tick mark past 70."
+  },
+  "latency_s": 1.3580136999953538,
+  "cost_usd": 0.00039049999999999995,
+  "error": null
+}

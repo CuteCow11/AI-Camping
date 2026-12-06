@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"10-20\", \"confidence\": 0.95, \"brief_reasoning\": \"The yellow needle tip points to the left, resting between the 10 and 20 PSI major tick marks.\"}\n```",
+  "parsed": {
+    "answer": "10-20",
+    "confidence": 0.95,
+    "brief_reasoning": "The yellow needle tip points to the left, resting between the 10 and 20 PSI major tick marks."
+  },
+  "latency_s": 20.546519299969077,
+  "cost_usd": 0.0004955,
+  "error": null
+}

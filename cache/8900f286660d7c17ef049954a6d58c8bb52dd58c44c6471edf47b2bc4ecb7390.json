@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge C's needle is pointing near 210 out of a max of 500, which is around 42%, while A is at ~55/120 (45%), B is at ~23/100 (23%), and D is at ~225/300 (75%)\u2014wait, let me re-evaluate D: max is 300, needle is at ~225 (75%). Let's check A: max 120, needle at ~55 (46%). Let's check C: max 500, needle at ~210 (42%). Let's check D: max 300, needle points past 250, roughly 260 out of 300 (~86%). Thus D is highest.\"}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge C's needle is pointing near 210 out of a max of 500, which is around 42%, while A is at ~55/120 (45%), B is at ~23/100 (23%), and D is at ~225/300 (75%)\u2014wait, let me re-evaluate D: max is 300, needle is at ~225 (75%). Let's check A: max 120, needle at ~55 (46%). Let's check C: max 500, needle at ~210 (42%). Let's check D: max 300, needle points past 250, roughly 260 out of 300 (~86%). Thus D is highest."
+  },
+  "latency_s": 3.9881032002158463,
+  "cost_usd": 0.0008949000000000001,
+  "error": null
+}

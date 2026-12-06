@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "```json\n{\"answer\": 0.1, \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing directly at the tick mark labeled .1 on the logarithmic scale.\"}\n```",
+  "parsed": {
+    "answer": 0.1,
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing directly at the tick mark labeled .1 on the logarithmic scale."
+  },
+  "latency_s": 7.76202779985033,
+  "cost_usd": 0.004097,
+  "error": null
+}

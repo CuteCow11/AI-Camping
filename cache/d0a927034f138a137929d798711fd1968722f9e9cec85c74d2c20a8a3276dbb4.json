@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to a value slightly less than 80, which is outside the red zone that begins after 80.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to a value slightly less than 80, which is outside the red zone that begins after 80."
+  },
+  "latency_s": 3.104798400076106,
+  "cost_usd": 0.0006447499999999999,
+  "error": null
+}

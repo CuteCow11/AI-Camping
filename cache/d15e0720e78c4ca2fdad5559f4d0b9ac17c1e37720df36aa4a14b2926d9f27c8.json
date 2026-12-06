@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The gauge needle points to approximately 105, which is inside the red zone spanning from roughly 85 to 110.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle points to approximately 105, which is inside the red zone spanning from roughly 85 to 110."
+  },
+  "latency_s": 2.596911800093949,
+  "cost_usd": 0.0005149,
+  "error": null
+}

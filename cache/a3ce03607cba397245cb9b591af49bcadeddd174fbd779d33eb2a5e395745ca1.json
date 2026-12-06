@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 130, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is clearly pointing to the tick mark halfway between 120 and 140, which is 130 kPa.\"}\n```",
+  "parsed": {
+    "answer": 130,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is clearly pointing to the tick mark halfway between 120 and 140, which is 130 kPa."
+  },
+  "latency_s": 3.5216582999564707,
+  "cost_usd": 0.0005009,
+  "error": null
+}

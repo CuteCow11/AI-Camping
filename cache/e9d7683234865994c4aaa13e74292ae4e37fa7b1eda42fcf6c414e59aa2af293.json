@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No image or textual gauge reading was provided, so the needle position cannot be visually inspected.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No image or textual gauge reading was provided, so the needle position cannot be visually inspected."
+  },
+  "latency_s": 2.789309399900958,
+  "cost_usd": 0.0,
+  "error": null
+}

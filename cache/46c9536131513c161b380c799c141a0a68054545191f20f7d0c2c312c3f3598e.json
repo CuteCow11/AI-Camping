@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"35961\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading the dials from left to right with alternating directions (CW, CCW, CW, CCW, CW): Dial 1 is at 3, Dial 2 is just past 5 (pointing nearly straight down at 5), Dial 3 is approaching 0 (between 9 and 0, so 9), Dial 4 is past 6 (between 6 and 7, so 6), and Dial 5 is just past 1.\"}\n```",
+  "parsed": {
+    "answer": "35961",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading the dials from left to right with alternating directions (CW, CCW, CW, CCW, CW): Dial 1 is at 3, Dial 2 is just past 5 (pointing nearly straight down at 5), Dial 3 is approaching 0 (between 9 and 0, so 9), Dial 4 is past 6 (between 6 and 7, so 6), and Dial 5 is just past 1."
+  },
+  "latency_s": 2.9517298999708146,
+  "cost_usd": 0.0006904999999999999,
+  "error": null
+}

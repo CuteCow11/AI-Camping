@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 880, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing to the inner ring (kPa), positioned between 800 and 1000, specifically at the fourth minor tick mark past 800, which corresponds to 880 kPa.\"}\n```",
+  "parsed": {
+    "answer": 880,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to the inner ring (kPa), positioned between 800 and 1000, specifically at the fourth minor tick mark past 800, which corresponds to 880 kPa."
+  },
+  "latency_s": 6.0605881998781115,
+  "cost_usd": 0.0005443,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is completely occluded by the large circular overlay on the right side of the gauge.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is completely occluded by the large circular overlay on the right side of the gauge."
+  },
+  "latency_s": 29.86093769990839,
+  "cost_usd": 0.0003604999999999999,
+  "error": null
+}

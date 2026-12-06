@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 24, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring measures in m/s with major ticks every 10 units and 5 minor subdivisions between them, making each minor tick equal to 2 m/s; the needle points precisely to the second minor tick after 20, which corresponds to 24 m/s.\"}\n```",
+  "parsed": {
+    "answer": 24,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures in m/s with major ticks every 10 units and 5 minor subdivisions between them, making each minor tick equal to 2 m/s; the needle points precisely to the second minor tick after 20, which corresponds to 24 m/s."
+  },
+  "latency_s": 8.694565800018609,
+  "cost_usd": 0.000908,
+  "error": null
+}

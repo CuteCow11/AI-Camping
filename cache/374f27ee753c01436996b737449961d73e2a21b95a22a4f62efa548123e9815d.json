@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"B\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge A is at ~18 out of 80 (~22.5%), Gauge B is at ~155 out of 200 (~77.5%), and Gauge C is at ~7 out of 16 (~43.7%), making B the highest fraction of its maximum.\"\n}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at ~18 out of 80 (~22.5%), Gauge B is at ~155 out of 200 (~77.5%), and Gauge C is at ~7 out of 16 (~43.7%), making B the highest fraction of its maximum."
+  },
+  "latency_s": 1.7130338000133634,
+  "cost_usd": 0.0006142999999999999,
+  "error": null
+}

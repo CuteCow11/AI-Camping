@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"A\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A is at approximately 200/300 (67%), B is at 20/120 (17%), C is at 6/16 (38%), D is at 50/200 (25%), and E is at 15/60 (25%), making A the highest fraction.\"}",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at approximately 200/300 (67%), B is at 20/120 (17%), C is at 6/16 (38%), D is at 50/200 (25%), and E is at 15/60 (25%), making A the highest fraction."
+  },
+  "latency_s": 16.53002639999613,
+  "cost_usd": 0.0004525,
+  "error": null
+}

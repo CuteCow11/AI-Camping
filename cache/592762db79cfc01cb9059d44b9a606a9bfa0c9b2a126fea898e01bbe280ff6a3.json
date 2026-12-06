@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"6308\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading the dials left to right: the first (CW) is between 6 and 7 (6), the second (CCW) is between 3 and 4 (3), the third (CW) is between 0 and 1 (0), and the fourth (CCW) is between 8 and 9 (8).\"}",
+  "parsed": {
+    "answer": "6308",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading the dials left to right: the first (CW) is between 6 and 7 (6), the second (CCW) is between 3 and 4 (3), the third (CW) is between 0 and 1 (0), and the fourth (CCW) is between 8 and 9 (8)."
+  },
+  "latency_s": 2.7045619999989867,
+  "cost_usd": 0.00045275000000000003,
+  "error": null
+}

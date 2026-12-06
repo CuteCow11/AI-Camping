@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle points near 0 kPa, while the red zone begins around 160 kPa.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points near 0 kPa, while the red zone begins around 160 kPa."
+  },
+  "latency_s": 14.944031399907544,
+  "cost_usd": 0.0,
+  "error": null
+}

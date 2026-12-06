@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"Between major labels like 0 and 10, there are 5 intervals, which means each minor tick division represents 2 units (10 / 5 = 2).\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "Between major labels like 0 and 10, there are 5 intervals, which means each minor tick division represents 2 units (10 / 5 = 2)."
+  },
+  "latency_s": 2.2304344000294805,
+  "cost_usd": 0.0005162,
+  "error": null
+}

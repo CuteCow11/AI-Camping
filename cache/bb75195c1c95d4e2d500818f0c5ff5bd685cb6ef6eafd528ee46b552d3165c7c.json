@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 5, \"confidence\": 0.95, \"brief_reasoning\": \"The primary scale runs from 0 to 200 with major labels at 0, 40, 80, 120, 160, 200 (step of 40). Between 0 and 40 there are 8 intervals, so each minor tick represents 40 / 8 = 5 units.\"}\n```",
+  "parsed": {
+    "answer": 5,
+    "confidence": 0.95,
+    "brief_reasoning": "The primary scale runs from 0 to 200 with major labels at 0, 40, 80, 120, 160, 200 (step of 40). Between 0 and 40 there are 8 intervals, so each minor tick represents 40 / 8 = 5 units."
+  },
+  "latency_s": 16.205633100122213,
+  "cost_usd": 0.0006162,
+  "error": null
+}

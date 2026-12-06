@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"0951\", \"confidence\": 0.9, \"brief_reasoning\": \"First dial is between 0 and 1 (closer to 0), second dial is near 9, third dial is between 5 and 6, fourth dial is near 1.\"}\n```",
+  "parsed": {
+    "answer": "0951",
+    "confidence": 0.9,
+    "brief_reasoning": "First dial is between 0 and 1 (closer to 0), second dial is near 9, third dial is between 5 and 6, fourth dial is near 1."
+  },
+  "latency_s": 6.557053199969232,
+  "cost_usd": 0.000543,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "```json\n{\"answer\": 4, \"confidence\": 1.0, \"brief_reasoning\": \"There are 5 subdivisions between major markings spaced 20 units apart, resulting in a value of 4 per minor tick.\"}\n```",
+  "parsed": {
+    "answer": 4,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 5 subdivisions between major markings spaced 20 units apart, resulting in a value of 4 per minor tick."
+  },
+  "latency_s": 8.945051700109616,
+  "cost_usd": 0.0038205,
+  "error": null
+}

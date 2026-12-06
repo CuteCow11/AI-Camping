@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 40, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major increments of 50, with 5 subdivisions between 0 and 50, meaning each tick mark represents 10 units; the needle is pointing exactly at the fourth tick mark after 0.\"}",
+  "parsed": {
+    "answer": 40,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major increments of 50, with 5 subdivisions between 0 and 50, meaning each tick mark represents 10 units; the needle is pointing exactly at the fourth tick mark after 0."
+  },
+  "latency_s": 2.223778699990362,
+  "cost_usd": 0.000675,
+  "error": null
+}

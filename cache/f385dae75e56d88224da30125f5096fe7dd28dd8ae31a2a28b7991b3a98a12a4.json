@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"1835\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading left to right: Dial 1 (CW) is just past 1, Dial 2 (CCW) is just before 9 (so 8), Dial 3 (CW) is just past 3, and Dial 4 (CCW) is just past 5.\"}",
+  "parsed": {
+    "answer": "1835",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading left to right: Dial 1 (CW) is just past 1, Dial 2 (CCW) is just before 9 (so 8), Dial 3 (CW) is just past 3, and Dial 4 (CCW) is just past 5."
+  },
+  "latency_s": 2.0953836999833584,
+  "cost_usd": 0.00043775,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"cannot_determine\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The needle tip in the second image is occluded by a black circular overlay, making the final reading impossible to determine.\"\n}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip in the second image is occluded by a black circular overlay, making the final reading impossible to determine."
+  },
+  "latency_s": 11.054419399937615,
+  "cost_usd": 0.0011725000000000001,
+  "error": null
+}

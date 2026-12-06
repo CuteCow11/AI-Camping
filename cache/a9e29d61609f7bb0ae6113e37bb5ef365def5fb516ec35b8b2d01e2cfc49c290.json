@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"A\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A reads approximately 95 out of 120, which is about 79% of its full-scale max, higher than the fractional values of B, C, and D.\"}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A reads approximately 95 out of 120, which is about 79% of its full-scale max, higher than the fractional values of B, C, and D."
+  },
+  "latency_s": 5.31333369994536,
+  "cost_usd": 0.0005349,
+  "error": null
+}

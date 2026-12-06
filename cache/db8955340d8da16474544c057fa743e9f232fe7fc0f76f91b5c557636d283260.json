@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": -0.75,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"At t=0 min, the pressure is approximately 3.5 bar. At t=2 min, the pressure has dropped to approximately 2.0 bar. The rate of change is (2.0 - 3.5) / 2 = -0.75 bar/min.\"\n}\n```",
+  "parsed": {
+    "answer": -0.75,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the pressure is approximately 3.5 bar. At t=2 min, the pressure has dropped to approximately 2.0 bar. The rate of change is (2.0 - 3.5) / 2 = -0.75 bar/min."
+  },
+  "latency_s": 14.587203700095415,
+  "cost_usd": 0.0012718999999999999,
+  "error": null
+}

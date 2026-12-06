@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 3.0, \"confidence\": 0.95, \"brief_reasoning\": \"The first image shows the gauge reading approximately 60 PSI at t=0 min, and the second image shows it reading approximately 75 PSI at t=5 min. The rate of change is (75 - 60) / 5 = 3.0 PSI/min.\"}\n```",
+  "parsed": {
+    "answer": 3.0,
+    "confidence": 0.95,
+    "brief_reasoning": "The first image shows the gauge reading approximately 60 PSI at t=0 min, and the second image shows it reading approximately 75 PSI at t=5 min. The rate of change is (75 - 60) / 5 = 3.0 PSI/min."
+  },
+  "latency_s": 27.182966500055045,
+  "cost_usd": 0.0009163,
+  "error": null
+}

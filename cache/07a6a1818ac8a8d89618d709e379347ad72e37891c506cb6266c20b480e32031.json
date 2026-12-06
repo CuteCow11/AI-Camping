@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"A\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A is at approximately 90% of its full scale, while B is at ~45%, C is at ~20%, and D is at ~15%.\"}",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at approximately 90% of its full scale, while B is at ~45%, C is at ~20%, and D is at ~15%."
+  },
+  "latency_s": 2.6764543000608683,
+  "cost_usd": 0.00039349999999999997,
+  "error": null
+}

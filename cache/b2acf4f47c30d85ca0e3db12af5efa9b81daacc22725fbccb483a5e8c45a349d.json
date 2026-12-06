@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 18, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major increments of 10, with 5 minor tick marks between each, meaning each minor tick represents 2 PSI; the needle is pointing at the fourth minor tick mark below 20, which corresponds to 18 PSI.\"}",
+  "parsed": {
+    "answer": 18,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major increments of 10, with 5 minor tick marks between each, meaning each minor tick represents 2 PSI; the needle is pointing at the fourth minor tick mark below 20, which corresponds to 18 PSI."
+  },
+  "latency_s": 3.9277896999847144,
+  "cost_usd": 0.0006825,
+  "error": null
+}

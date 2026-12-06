@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge B is at approximately 250 out of 500 (50%), Gauge A is at 4/16 (25%), Gauge C is at 180/300 (60%), Gauge D is at 30/120 (25%), and Gauge E is at 45/100 (45%); comparing the fractions, C is the highest.\"}",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B is at approximately 250 out of 500 (50%), Gauge A is at 4/16 (25%), Gauge C is at 180/300 (60%), Gauge D is at 30/120 (25%), and Gauge E is at 45/100 (45%); comparing the fractions, C is the highest."
+  },
+  "latency_s": 5.216410199878737,
+  "cost_usd": 0.000469,
+  "error": null
+}

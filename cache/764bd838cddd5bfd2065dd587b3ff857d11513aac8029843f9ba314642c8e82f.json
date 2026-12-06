@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"A\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A's needle points to about 45 out of 60 bar, which is 75%, a higher fraction of its maximum than any of the other gauges.\"}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A's needle points to about 45 out of 60 bar, which is 75%, a higher fraction of its maximum than any of the other gauges."
+  },
+  "latency_s": 2.193819700041786,
+  "cost_usd": 0.0005255,
+  "error": null
+}

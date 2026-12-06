@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "{\"answer\": \"10-100\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is clearly positioned between the major numbered labels 10 and 100 on the gauge's scale.\"}",
+  "parsed": {
+    "answer": "10-100",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is clearly positioned between the major numbered labels 10 and 100 on the gauge's scale."
+  },
+  "latency_s": 5.511503099929541,
+  "cost_usd": 0.0019095,
+  "error": null
+}

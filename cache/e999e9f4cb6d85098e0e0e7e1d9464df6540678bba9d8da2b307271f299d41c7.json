@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 81, \"confidence\": 0.95, \"brief_reasoning\": \"The blue needle points slightly past the 80 PSI mark, aligned with the first tick mark above 80.\"}\n```",
+  "parsed": {
+    "answer": 81,
+    "confidence": 0.95,
+    "brief_reasoning": "The blue needle points slightly past the 80 PSI mark, aligned with the first tick mark above 80."
+  },
+  "latency_s": 1.6744254000950605,
+  "cost_usd": 0.0004859,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"3274\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading the dials from left to right: the first is between 3 and 4 (3), the second is between 2 and 3 (2), the third is between 7 and 8 (7), and the fourth is between 4 and 5 (4).\"}",
+  "parsed": {
+    "answer": "3274",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading the dials from left to right: the first is between 3 and 4 (3), the second is between 2 and 3 (2), the third is between 7 and 8 (7), and the fourth is between 4 and 5 (4)."
+  },
+  "latency_s": 3.0435907999053597,
+  "cost_usd": 0.00043325,
+  "error": null
+}

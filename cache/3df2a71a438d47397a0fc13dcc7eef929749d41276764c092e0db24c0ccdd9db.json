@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 124,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge reads in kPa with major numbers every 20 units (100, 120, 140). Between 120 and 140 there are 10 subdivisions, meaning each small tick represents 2 kPa. The needle points precisely to the second tick past 120, corresponding to 124 kPa.\"\n}\n```",
+  "parsed": {
+    "answer": 124,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge reads in kPa with major numbers every 20 units (100, 120, 140). Between 120 and 140 there are 10 subdivisions, meaning each small tick represents 2 kPa. The needle points precisely to the second tick past 120, corresponding to 124 kPa."
+  },
+  "latency_s": 5.416713699931279,
+  "cost_usd": 0.000969,
+  "error": null
+}

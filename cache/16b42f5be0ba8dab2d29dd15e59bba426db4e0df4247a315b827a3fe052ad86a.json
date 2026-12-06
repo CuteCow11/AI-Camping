@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 1, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale ranges from 0 to 60 with major labels every 10 units and 10 intervals between each major label, meaning each minor tick division represents 1 unit.\"}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale ranges from 0 to 60 with major labels every 10 units and 10 intervals between each major label, meaning each minor tick division represents 1 unit."
+  },
+  "latency_s": 4.114364600041881,
+  "cost_usd": 0.0005187,
+  "error": null
+}

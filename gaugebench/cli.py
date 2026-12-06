@@ -8,8 +8,6 @@ from pathlib import Path
 
 import click
 
-from gaugebench.eval.models import load_model_specs, smoke_test_models
-
 LOGGER = logging.getLogger("gaugebench")
 
 
@@ -187,6 +185,8 @@ def eval_cmd(
     smoke_test: bool,
 ) -> None:
     """Evaluate multimodal models or replay cached responses."""
+    from gaugebench.eval.models import load_model_specs, smoke_test_models
+
     root: Path = ctx.obj["root"]
     cfg_path = models_config or (root / "configs" / "models.yaml")
     defaults, specs = load_model_specs(cfg_path)
@@ -296,6 +296,28 @@ def dashboard(ctx: click.Context, port: int, headless: bool) -> None:
         cmd.extend(["--server.headless", "true"])
     click.echo(click.style(f"[dashboard] starting on port {port}", fg="cyan"))
     subprocess.run(cmd, cwd=root, check=True)
+
+
+@main.command()
+@click.option("--host", default="127.0.0.1", show_default=True)
+@click.option("--port", type=click.IntRange(1024, 65535), default=8000, show_default=True)
+@click.pass_context
+def web(ctx: click.Context, host: str, port: int) -> None:
+    """Launch the React frontend and GaugeBench HTTP inference API server."""
+    from gaugebench.app.server import serve_web
+
+    root: Path = ctx.obj["root"]
+    dist_dir = root / "frontend" / "dist"
+    if not dist_dir.exists():
+        click.echo(
+            click.style(
+                "[web] frontend/dist missing; serving API/static only. "
+                "Build UI via `npm install && npm run build` in frontend/.",
+                fg="yellow",
+            )
+        )
+    click.echo(click.style(f"[web] listening on http://{host}:{port}", fg="green"))
+    serve_web(host=host, port=port)
 
 
 @main.command(name="all")

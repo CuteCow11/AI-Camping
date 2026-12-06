@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"B\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge B is at approximately 13 bar out of 16 (81%), which is a higher fraction of its maximum than A (~20%), C (~35%), or D (~25%).\"}",
+  "parsed": {
+    "answer": "B",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge B is at approximately 13 bar out of 16 (81%), which is a higher fraction of its maximum than A (~20%), C (~35%), or D (~25%)."
+  },
+  "latency_s": 54.44871090003289,
+  "cost_usd": 0.00039949999999999995,
+  "error": null
+}

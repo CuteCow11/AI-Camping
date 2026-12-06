@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The zoomed-in image clearly shows the needle tip pointing directly within the red zone area past the value of 200.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The zoomed-in image clearly shows the needle tip pointing directly within the red zone area past the value of 200."
+  },
+  "latency_s": 3.3776030000299215,
+  "cost_usd": 0.000838,
+  "error": null
+}

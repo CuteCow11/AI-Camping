@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 1, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to the first major tick mark to the left of 0, which corresponds to 1 bar based on the gauge's scale and numbering.\"}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the first major tick mark to the left of 0, which corresponds to 1 bar based on the gauge's scale and numbering."
+  },
+  "latency_s": 2.2336144999135286,
+  "cost_usd": 0.0005034,
+  "error": null
+}

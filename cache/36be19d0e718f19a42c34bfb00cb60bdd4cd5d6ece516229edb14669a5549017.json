@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 28, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle is pointing to the tick mark representing 28 PSI, just below the 30 PSI mark.\"}\n```",
+  "parsed": {
+    "answer": 28,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle is pointing to the tick mark representing 28 PSI, just below the 30 PSI mark."
+  },
+  "latency_s": 4.9354745000600815,
+  "cost_usd": 0.0004859,
+  "error": null
+}

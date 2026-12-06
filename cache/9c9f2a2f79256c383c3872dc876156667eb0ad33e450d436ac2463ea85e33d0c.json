@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"C\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge A is at ~45%, Gauge B is at ~80%, and Gauge C is at ~65% of their respective full-scale ranges; however, re-evaluating the needle positions, Gauge B is at approximately 400/500 (80%), Gauge C is at approximately 38/60 (~63%), and Gauge A is at approximately 45/100 (45%), making B the closest to its maximum.\"}",
+  "parsed": {
+    "answer": "C",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge A is at ~45%, Gauge B is at ~80%, and Gauge C is at ~65% of their respective full-scale ranges; however, re-evaluating the needle positions, Gauge B is at approximately 400/500 (80%), Gauge C is at approximately 38/60 (~63%), and Gauge A is at approximately 45/100 (45%), making B the closest to its maximum."
+  },
+  "latency_s": 4.416941900039092,
+  "cost_usd": 0.00048449999999999996,
+  "error": null
+}

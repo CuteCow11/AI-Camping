@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 3.2, \"confidence\": 0.95, \"brief_reasoning\": \"The outer scale ranges from 0 to 10 with major markings every 2 units and minor markings every 0.4 units; the needle points to the third minor tick mark past 2, which corresponds to 3.2 bar.\"}",
+  "parsed": {
+    "answer": 3.2,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer scale ranges from 0 to 10 with major markings every 2 units and minor markings every 0.4 units; the needle points to the third minor tick mark past 2, which corresponds to 3.2 bar."
+  },
+  "latency_s": 7.861640200018883,
+  "cost_usd": 0.00040775,
+  "error": null
+}

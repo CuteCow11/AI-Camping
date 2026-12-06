@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 8,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle is pointing to approximately 8 on the inner reddish ring labeled (GPM), corresponding to about 30 L/min on the outer ring.\"\n}\n```",
+  "parsed": {
+    "answer": 8,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to approximately 8 on the inner reddish ring labeled (GPM), corresponding to about 30 L/min on the outer ring."
+  },
+  "latency_s": 5.754740099888295,
+  "cost_usd": 0.0005246,
+  "error": null
+}

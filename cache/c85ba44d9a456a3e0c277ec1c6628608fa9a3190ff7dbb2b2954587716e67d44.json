@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 5, \"confidence\": 0.9, \"brief_reasoning\": \"The gauge is logarithmic, and the needle is pointing exactly at the tick mark halfway between 1 and 10, which on a logarithmic scale represents 5.\"}",
+  "parsed": {
+    "answer": 5,
+    "confidence": 0.9,
+    "brief_reasoning": "The gauge is logarithmic, and the needle is pointing exactly at the tick mark halfway between 1 and 10, which on a logarithmic scale represents 5."
+  },
+  "latency_s": 5.667470900109038,
+  "cost_usd": 0.00065325,
+  "error": null
+}

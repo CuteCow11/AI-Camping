@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 5.5, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing halfway between the 5 and 6 marks on the inner scale, which represents bar.\"}",
+  "parsed": {
+    "answer": 5.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing halfway between the 5 and 6 marks on the inner scale, which represents bar."
+  },
+  "latency_s": 3.7234461999032646,
+  "cost_usd": 0.00036574999999999997,
+  "error": null
+}

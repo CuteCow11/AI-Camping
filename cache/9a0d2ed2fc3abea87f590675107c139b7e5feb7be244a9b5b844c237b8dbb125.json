@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 18,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge needle points to the tick mark representing 18 PSI between 10 and 20 (specifically four tick marks above 10, with each major interval of 10 divided into 5 subdivisions of 2 PSI each).\"\n}\n```",
+  "parsed": {
+    "answer": 18,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle points to the tick mark representing 18 PSI between 10 and 20 (specifically four tick marks above 10, with each major interval of 10 divided into 5 subdivisions of 2 PSI each)."
+  },
+  "latency_s": 9.45607820013538,
+  "cost_usd": 0.0009015,
+  "error": null
+}

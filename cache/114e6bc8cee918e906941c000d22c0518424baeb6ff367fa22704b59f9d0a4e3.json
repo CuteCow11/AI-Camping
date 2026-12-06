@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 4.0,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle is pointing to the mark between 0 and 10, specifically 4 degrees C, as there are 5 subdivisions between 0 and 10 (each worth 2 degrees) and the needle is pointing at the second small tick mark after 0.\"\n}\n```",
+  "parsed": {
+    "answer": 4.0,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to the mark between 0 and 10, specifically 4 degrees C, as there are 5 subdivisions between 0 and 10 (each worth 2 degrees) and the needle is pointing at the second small tick mark after 0."
+  },
+  "latency_s": 3.874723199987784,
+  "cost_usd": 0.0009189999999999999,
+  "error": null
+}

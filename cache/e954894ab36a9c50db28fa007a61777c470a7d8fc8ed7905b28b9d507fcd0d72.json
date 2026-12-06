@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 2, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing two small tick marks past the 0 mark, and since each major interval of 10 is divided into 5 segments, each tick mark represents 2 units.\"}",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing two small tick marks past the 0 mark, and since each major interval of 10 is divided into 5 segments, each tick mark represents 2 units."
+  },
+  "latency_s": 2.5487293999176472,
+  "cost_usd": 0.00038449999999999997,
+  "error": null
+}

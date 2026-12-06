@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A is at approximately 15/120 (12.5%), Gauge B is at roughly 120/300 (40%), and Gauge C is at about 145/200 (72.5%), making C the closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at approximately 15/120 (12.5%), Gauge B is at roughly 120/300 (40%), and Gauge C is at about 145/200 (72.5%), making C the closest to its maximum."
+  },
+  "latency_s": 3.3845808000769466,
+  "cost_usd": 0.0005893,
+  "error": null
+}

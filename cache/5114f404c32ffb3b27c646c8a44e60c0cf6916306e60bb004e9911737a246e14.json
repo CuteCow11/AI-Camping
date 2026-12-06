@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_omni",
+  "litellm_id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "raw_text": "{\"answer\": \"30-50\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle tip is positioned between the major tick labels 30 and 50.\"}",
+  "parsed": {
+    "answer": "30-50",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip is positioned between the major tick labels 30 and 50."
+  },
+  "latency_s": 3.4985725998412818,
+  "cost_usd": 0.0,
+  "error": null
+}

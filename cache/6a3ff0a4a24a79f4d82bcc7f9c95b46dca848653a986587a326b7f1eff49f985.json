@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 36,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to 36 on the outer ring, which corresponds to L/min.\"\n}\n```",
+  "parsed": {
+    "answer": 36,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to 36 on the outer ring, which corresponds to L/min."
+  },
+  "latency_s": 2.9166661999188364,
+  "cost_usd": 0.0008255,
+  "error": null
+}

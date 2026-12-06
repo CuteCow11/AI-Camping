@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing into the red zone, which begins shortly after the 200 mark.\"}",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing into the red zone, which begins shortly after the 200 mark."
+  },
+  "latency_s": 2.2305797000881284,
+  "cost_usd": 0.00035874999999999997,
+  "error": null
+}

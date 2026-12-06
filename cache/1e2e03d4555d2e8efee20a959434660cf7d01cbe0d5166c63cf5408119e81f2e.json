@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"2801\", \"confidence\": 0.95, \"brief_reasoning\": \"The first dial (CCW) is at 2, the second dial (CW) is pointing near 8, the third dial (CCW) is near 0, and the fourth dial (CW) is at 1.\"}\n```",
+  "parsed": {
+    "answer": "2801",
+    "confidence": 0.95,
+    "brief_reasoning": "The first dial (CCW) is at 2, the second dial (CW) is pointing near 8, the third dial (CCW) is near 0, and the fourth dial (CW) is at 1."
+  },
+  "latency_s": 8.163051899988204,
+  "cost_usd": 0.0005679999999999999,
+  "error": null
+}

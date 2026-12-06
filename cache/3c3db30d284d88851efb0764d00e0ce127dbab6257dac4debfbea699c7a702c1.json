@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 20, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing to the first major tick mark after 0 on the outer ring, which corresponds to 20 kPa based on the scale increments.\"}",
+  "parsed": {
+    "answer": 20,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to the first major tick mark after 0 on the outer ring, which corresponds to 20 kPa based on the scale increments."
+  },
+  "latency_s": 5.627291399985552,
+  "cost_usd": 0.00037775,
+  "error": null
+}

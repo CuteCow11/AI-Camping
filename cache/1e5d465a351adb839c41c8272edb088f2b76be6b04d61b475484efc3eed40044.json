@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"40-60\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The red needle tip points to a value between 40 and 60 on the outer PSI scale.\"\n}\n```",
+  "parsed": {
+    "answer": "40-60",
+    "confidence": 1.0,
+    "brief_reasoning": "The red needle tip points to a value between 40 and 60 on the outer PSI scale."
+  },
+  "latency_s": 3.5574758001603186,
+  "cost_usd": 0.000508,
+  "error": null
+}

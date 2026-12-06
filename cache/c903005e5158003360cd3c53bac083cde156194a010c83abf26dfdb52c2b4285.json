@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 3.75, \"confidence\": 0.95, \"brief_reasoning\": \"The initial reading is 35C and the final reading is 50C over a 4-minute interval, resulting in a rate of (50-35)/4 = 3.75 C/min.\"}",
+  "parsed": {
+    "answer": 3.75,
+    "confidence": 0.95,
+    "brief_reasoning": "The initial reading is 35C and the final reading is 50C over a 4-minute interval, resulting in a rate of (50-35)/4 = 3.75 C/min."
+  },
+  "latency_s": 59.08122040005401,
+  "cost_usd": 0.0009605,
+  "error": null
+}

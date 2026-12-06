@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to a value between 40 and 60 kPa, which is far from the red zone that starts at 160 kPa.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to a value between 40 and 60 kPa, which is far from the red zone that starts at 160 kPa."
+  },
+  "latency_s": 2.2447078998666257,
+  "cost_usd": 0.0013074999999999999,
+  "error": null
+}

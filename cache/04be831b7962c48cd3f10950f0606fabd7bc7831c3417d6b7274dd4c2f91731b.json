@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"92049\", \"confidence\": 0.95, \"brief_reasoning\": \"The dials read left to right as 9, 2, 0, 4, and 9, accounting for the alternating rotation directions.\"}\n```",
+  "parsed": {
+    "answer": "92049",
+    "confidence": 0.95,
+    "brief_reasoning": "The dials read left to right as 9, 2, 0, 4, and 9, accounting for the alternating rotation directions."
+  },
+  "latency_s": 3.6743326999712735,
+  "cost_usd": 0.0005254999999999999,
+  "error": null
+}

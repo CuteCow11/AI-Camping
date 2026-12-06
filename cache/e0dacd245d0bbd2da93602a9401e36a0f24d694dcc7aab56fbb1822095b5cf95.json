@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge needle is pointing at approximately 11 bar, which is outside the red zone that begins after 12 bar.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing at approximately 11 bar, which is outside the red zone that begins after 12 bar."
+  },
+  "latency_s": 3.551079999888316,
+  "cost_usd": 0.00036774999999999997,
+  "error": null
+}

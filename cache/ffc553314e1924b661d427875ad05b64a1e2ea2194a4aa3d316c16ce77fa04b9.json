@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The gauge needle is pointing near 120 RPM, which is located in the black operating zone well away from the red zone on the right.\"\n}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing near 120 RPM, which is located in the black operating zone well away from the red zone on the right."
+  },
+  "latency_s": 2.211500500096008,
+  "cost_usd": 0.0008479999999999999,
+  "error": null
+}

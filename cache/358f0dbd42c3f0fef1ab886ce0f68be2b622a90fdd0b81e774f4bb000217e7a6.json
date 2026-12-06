@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The inner blue ring represents PSI, and the red needle points to approximately 2 on the inner scale.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The inner blue ring represents PSI, and the red needle points to approximately 2 on the inner scale."
+  },
+  "latency_s": 3.8810866998974234,
+  "cost_usd": 0.0004768,
+  "error": null
+}

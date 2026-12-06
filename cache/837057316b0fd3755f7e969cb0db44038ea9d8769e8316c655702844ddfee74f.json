@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The tip of the needle is completely occluded by a dark circular overlay, making it impossible to determine the exact reading.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The tip of the needle is completely occluded by a dark circular overlay, making it impossible to determine the exact reading."
+  },
+  "latency_s": 51.159991699969396,
+  "cost_usd": 0.00036649999999999996,
+  "error": null
+}

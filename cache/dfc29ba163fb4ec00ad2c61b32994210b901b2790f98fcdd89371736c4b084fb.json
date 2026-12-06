@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"C\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge A is at ~40%, Gauge B is at 50%, and Gauge C is at ~85% of their respective full-scale ranges.\"}",
+  "parsed": {
+    "answer": "C",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge A is at ~40%, Gauge B is at 50%, and Gauge C is at ~85% of their respective full-scale ranges."
+  },
+  "latency_s": 1.7953866000752896,
+  "cost_usd": 0.00038399999999999996,
+  "error": null
+}

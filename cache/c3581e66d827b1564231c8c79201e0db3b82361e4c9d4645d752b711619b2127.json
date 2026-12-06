@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"40-60\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is pointing between the 40 and 60 major tick marks on the outer PSI scale.\"}",
+  "parsed": {
+    "answer": "40-60",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is pointing between the 40 and 60 major tick marks on the outer PSI scale."
+  },
+  "latency_s": 3.3206329001113772,
+  "cost_usd": 0.00036974999999999996,
+  "error": null
+}

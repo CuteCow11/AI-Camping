@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"C\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"Gauge C's needle is at approximately 72 PSI out of 100 max (72%), whereas Gauge A is around 32 L/min out of 80 max (40%) and Gauge B is around 42 out of 120 max (35%).\"\n}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge C's needle is at approximately 72 PSI out of 100 max (72%), whereas Gauge A is around 32 L/min out of 80 max (40%) and Gauge B is around 42 out of 120 max (35%)."
+  },
+  "latency_s": 2.6204458998981863,
+  "cost_usd": 0.0006092999999999999,
+  "error": null
+}

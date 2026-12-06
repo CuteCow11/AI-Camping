@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A is at about 35 PSI out of 100 (35%), gauge B is at about 175 RPM out of 300 (58%), and gauge C is at about 13 bar out of 16 (81%); wait, let's re-examine C: needle points to around 13 out of 16, which is 81.25%, while B points to about 175 out of 300 (approx 58%), and A is around 35%. Let's check C again: 0 is bottom left, 16 is bottom right, 8 is top. The needle is pointing down-right towards roughly 13. 13/16 = 0.8125. Gauge B: 0 is bottom, 300 is bottom-right, needle points to about 170-175, 175/300 = 0.58. Gauge A: 0 is bottom, 100 is bottom-right, needle points to roughly 35, 35/100 = 0.35. Therefore, gauge C is closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at about 35 PSI out of 100 (35%), gauge B is at about 175 RPM out of 300 (58%), and gauge C is at about 13 bar out of 16 (81%); wait, let's re-examine C: needle points to around 13 out of 16, which is 81.25%, while B points to about 175 out of 300 (approx 58%), and A is around 35%. Let's check C again: 0 is bottom left, 16 is bottom right, 8 is top. The needle is pointing down-right towards roughly 13. 13/16 = 0.8125. Gauge B: 0 is bottom, 300 is bottom-right, needle points to about 170-175, 175/300 = 0.58. Gauge A: 0 is bottom, 100 is bottom-right, needle points to roughly 35, 35/100 = 0.35. Therefore, gauge C is closest to its maximum."
+  },
+  "latency_s": 3.8513529000338167,
+  "cost_usd": 0.0010968,
+  "error": null
+}

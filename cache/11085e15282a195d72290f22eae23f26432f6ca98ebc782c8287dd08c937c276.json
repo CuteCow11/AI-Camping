@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 83,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The outer ring measures L/min with major increments of 20 (between 60, 80, 100) and minor tick marks every 2 units; the needle points precisely to the tick mark at 83.\"\n}\n```",
+  "parsed": {
+    "answer": 83,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures L/min with major increments of 20 (between 60, 80, 100) and minor tick marks every 2 units; the needle points precisely to the tick mark at 83."
+  },
+  "latency_s": 8.138482199981809,
+  "cost_usd": 0.0009055,
+  "error": null
+}

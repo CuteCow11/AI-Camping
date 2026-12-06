@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 83, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points slightly past 80 on the outer L/min ring, near 83 based on the tick spacing.\"}\n```",
+  "parsed": {
+    "answer": 83,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points slightly past 80 on the outer L/min ring, near 83 based on the tick spacing."
+  },
+  "latency_s": 4.061513100052252,
+  "cost_usd": 0.0004923999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"5056\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Reading the dials from left to right: first dial is just past 5 (pointing to 5), second dial CCW is at 0, third dial CW is at 5, and fourth dial CCW is at 6.\"\n}\n```",
+  "parsed": {
+    "answer": "5056",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading the dials from left to right: first dial is just past 5 (pointing to 5), second dial CCW is at 0, third dial CW is at 5, and fourth dial CCW is at 6."
+  },
+  "latency_s": 3.459847800200805,
+  "cost_usd": 0.000588,
+  "error": null
+}

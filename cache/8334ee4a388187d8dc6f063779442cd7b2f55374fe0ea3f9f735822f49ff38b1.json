@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 85, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing exactly halfway between the 80 and 90 marks on the outer scale.\"}",
+  "parsed": {
+    "answer": 85,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing exactly halfway between the 80 and 90 marks on the outer scale."
+  },
+  "latency_s": 4.7078092999290675,
+  "cost_usd": 0.00036175,
+  "error": null
+}

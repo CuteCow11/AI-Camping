@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 40,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to the tick mark representing 40 on the logarithmic scale between 10 and 100.\"\n}\n```",
+  "parsed": {
+    "answer": 40,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the tick mark representing 40 on the logarithmic scale between 10 and 100."
+  },
+  "latency_s": 8.183694700011984,
+  "cost_usd": 0.0008395999999999999,
+  "error": null
+}

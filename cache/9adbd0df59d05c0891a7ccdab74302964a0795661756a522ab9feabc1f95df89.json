@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 7, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle points just below the 10 L/min mark, specifically at the 7 L/min graduation based on the scale divisions between 0 and 10.\"}\n```",
+  "parsed": {
+    "answer": 7,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle points just below the 10 L/min mark, specifically at the 7 L/min graduation based on the scale divisions between 0 and 10."
+  },
+  "latency_s": 3.6223408000078052,
+  "cost_usd": 0.0005165,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -2.0, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the pressure is approximately 50 PSI. At t=5 min, the pressure is approximately 40 PSI. The rate of change is (40 - 50) / 5 = -10 / 5 = -2.0 PSI/min.\"}\n```",
+  "parsed": {
+    "answer": -2.0,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the pressure is approximately 50 PSI. At t=5 min, the pressure is approximately 40 PSI. The rate of change is (40 - 50) / 5 = -10 / 5 = -2.0 PSI/min."
+  },
+  "latency_s": 3.77512210002169,
+  "cost_usd": 0.0012494,
+  "error": null
+}

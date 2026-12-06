@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 0.1,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle tip is pointing directly at the 0.1 mark on the logarithmic scale, as confirmed by the zoomed crop.\"\n}\n```",
+  "parsed": {
+    "answer": 0.1,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip is pointing directly at the 0.1 mark on the logarithmic scale, as confirmed by the zoomed crop."
+  },
+  "latency_s": 8.806187399895862,
+  "cost_usd": 0.0008420999999999999,
+  "error": null
+}

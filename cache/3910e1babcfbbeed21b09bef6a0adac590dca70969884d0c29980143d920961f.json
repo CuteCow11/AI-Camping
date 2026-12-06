@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 53, \"confidence\": 0.95, \"brief_reasoning\": \"The red needle points to the outer black scale (kPa), specifically past the 40 mark by about 1.3 major divisions where each major division between 40 and 80 is 10 units (with 4 minor subdivisions per interval, making each tick mark equal to 2.5 kPa).\"}\n```",
+  "parsed": {
+    "answer": 53,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle points to the outer black scale (kPa), specifically past the 40 mark by about 1.3 major divisions where each major division between 40 and 80 is 10 units (with 4 minor subdivisions per interval, making each tick mark equal to 2.5 kPa)."
+  },
+  "latency_s": 6.328819200163707,
+  "cost_usd": 0.0005893000000000001,
+  "error": null
+}

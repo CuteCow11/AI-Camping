@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"30-50\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle points toward the black overlay located between the major labels 30 and 50.\"}",
+  "parsed": {
+    "answer": "30-50",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points toward the black overlay located between the major labels 30 and 50."
+  },
+  "latency_s": 19.43120660004206,
+  "cost_usd": 0.0,
+  "error": null
+}

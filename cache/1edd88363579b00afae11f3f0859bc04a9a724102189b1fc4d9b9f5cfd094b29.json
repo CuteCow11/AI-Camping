@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -4, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major ticks every 10 units, with 5 subdivisions between 0 and -10, meaning each tick represents 2 units. The needle tip points to the second tick below 0, which corresponds to -4.\"}\n```",
+  "parsed": {
+    "answer": -4,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major ticks every 10 units, with 5 subdivisions between 0 and -10, meaning each tick represents 2 units. The needle tip points to the second tick below 0, which corresponds to -4."
+  },
+  "latency_s": 3.6939461000729352,
+  "cost_usd": 0.0008764999999999999,
+  "error": null
+}

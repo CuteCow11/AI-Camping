@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 850, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing halfway between the 800 and 900 mark (implied by the scale) on the inner kPa ring, which corresponds to approximately 850 kPa.\"}",
+  "parsed": {
+    "answer": 850,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing halfway between the 800 and 900 mark (implied by the scale) on the inner kPa ring, which corresponds to approximately 850 kPa."
+  },
+  "latency_s": 1.803920399863273,
+  "cost_usd": 0.00039275,
+  "error": null
+}

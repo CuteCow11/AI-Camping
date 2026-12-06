@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 200,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points past 100 on the logarithmic scale, specifically at the first major tick mark above 100, which corresponds to 200 mbar.\"\n}\n```",
+  "parsed": {
+    "answer": 200,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points past 100 on the logarithmic scale, specifically at the first major tick mark above 100, which corresponds to 200 mbar."
+  },
+  "latency_s": 5.905172999948263,
+  "cost_usd": 0.0005393,
+  "error": null
+}

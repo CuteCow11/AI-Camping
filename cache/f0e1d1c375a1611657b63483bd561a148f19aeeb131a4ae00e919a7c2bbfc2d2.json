@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 130, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing past the 100 mark, approximately three-fifths of the way to the 150 mark, which corresponds to 130 RPM.\"}",
+  "parsed": {
+    "answer": 130,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing past the 100 mark, approximately three-fifths of the way to the 150 mark, which corresponds to 130 RPM."
+  },
+  "latency_s": 57.0429939001333,
+  "cost_usd": 0.00038449999999999997,
+  "error": null
+}

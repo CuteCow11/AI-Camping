@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge needle is pointing towards the 60 kPa mark, which is well outside the red zone that begins near 160 kPa.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing towards the 60 kPa mark, which is well outside the red zone that begins near 160 kPa."
+  },
+  "latency_s": 4.43604029994458,
+  "cost_usd": 0.00037224999999999997,
+  "error": null
+}

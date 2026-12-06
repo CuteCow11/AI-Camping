@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 130, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major increments of 20, and the needle is positioned exactly halfway between the 120 and 140 marks.\"}",
+  "parsed": {
+    "answer": 130,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major increments of 20, and the needle is positioned exactly halfway between the 120 and 140 marks."
+  },
+  "latency_s": 9.02468889998272,
+  "cost_usd": 0.00037699999999999995,
+  "error": null
+}

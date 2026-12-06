@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 3.8, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to approximately 3.8 on the inner ring (bar), which corresponds to around 55 PSI on the outer ring.\"}\n```",
+  "parsed": {
+    "answer": 3.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to approximately 3.8 on the inner ring (bar), which corresponds to around 55 PSI on the outer ring."
+  },
+  "latency_s": 2.7065403999295086,
+  "cost_usd": 0.0008323999999999999,
+  "error": null
+}

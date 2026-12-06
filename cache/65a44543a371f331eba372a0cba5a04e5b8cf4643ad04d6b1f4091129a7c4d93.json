@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 2, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale goes from 0 to 60 with 30 major intervals, and there are 5 subdivisions between each major interval (e.g., between 0 and 10), meaning each tick represents 10/5 = 2 units.\"}",
+  "parsed": {
+    "answer": 2,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale goes from 0 to 60 with 30 major intervals, and there are 5 subdivisions between each major interval (e.g., between 0 and 10), meaning each tick represents 10/5 = 2 units."
+  },
+  "latency_s": 1.3393005998805165,
+  "cost_usd": 0.00041024999999999997,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to approximately 190 kPa, which is just below the red zone that starts around 195 kPa.\"\n}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to approximately 190 kPa, which is just below the red zone that starts around 195 kPa."
+  },
+  "latency_s": 5.997137600090355,
+  "cost_usd": 0.0005124,
+  "error": null
+}

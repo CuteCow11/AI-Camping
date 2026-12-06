@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 5, \"confidence\": 0.95, \"brief_reasoning\": \"The red needle points exactly halfway between 0 and 10 L/min, which corresponds to 5 L/min.\"}\n```",
+  "parsed": {
+    "answer": 5,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle points exactly halfway between 0 and 10 L/min, which corresponds to 5 L/min."
+  },
+  "latency_s": 1.9708558002021164,
+  "cost_usd": 0.000489,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 650,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The outer ring needle points to 6.5 bar, which corresponds to 650 kPa on the inner ring scale.\"\n}\n```",
+  "parsed": {
+    "answer": 650,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring needle points to 6.5 bar, which corresponds to 650 kPa on the inner ring scale."
+  },
+  "latency_s": 8.115365599980578,
+  "cost_usd": 0.0008448999999999999,
+  "error": null
+}

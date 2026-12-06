@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No image or gauge readings were provided, so visual inspection is required and cannot be performed.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No image or gauge readings were provided, so visual inspection is required and cannot be performed."
+  },
+  "latency_s": 2.351679899962619,
+  "cost_usd": 0.0,
+  "error": null
+}

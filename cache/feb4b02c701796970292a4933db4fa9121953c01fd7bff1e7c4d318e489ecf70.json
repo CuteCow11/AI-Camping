@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 15.6, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge reads in increments of 0.2 bar (5 subdivisions between 14 and 16, so each tick is 0.4? Wait, let's recount: between 14 and 16 there are 5 spaces, meaning each major/minor division represents 0.4 bar? Let's check: 14, 14.4, 14.8, 15.2, 15.6, 16. The needle points to the tick mark just before 16, which corresponds to 15.6 bar.\"}\n```",
+  "parsed": {
+    "answer": 15.6,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge reads in increments of 0.2 bar (5 subdivisions between 14 and 16, so each tick is 0.4? Wait, let's recount: between 14 and 16 there are 5 spaces, meaning each major/minor division represents 0.4 bar? Let's check: 14, 14.4, 14.8, 15.2, 15.6, 16. The needle points to the tick mark just before 16, which corresponds to 15.6 bar."
+  },
+  "latency_s": 2.4462509998120368,
+  "cost_usd": 0.0010765,
+  "error": null
+}

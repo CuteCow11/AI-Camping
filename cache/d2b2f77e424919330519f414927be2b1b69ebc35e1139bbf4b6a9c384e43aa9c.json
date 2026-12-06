@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip points directly into the red zone near the 300 RPM mark.\"}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip points directly into the red zone near the 300 RPM mark."
+  },
+  "latency_s": 1.8796085000503808,
+  "cost_usd": 0.0007979999999999999,
+  "error": null
+}

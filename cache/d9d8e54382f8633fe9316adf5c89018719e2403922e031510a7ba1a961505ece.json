@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 200, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle points directly to the 200 RPM mark.\"}\n```",
+  "parsed": {
+    "answer": 200,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle points directly to the 200 RPM mark."
+  },
+  "latency_s": 3.5007688000332564,
+  "cost_usd": 0.0004634,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 52, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge is marked in increments of 2 bar (since there are 5 subdivisions between 0 and 10), and the needle points slightly past the 50 mark, exactly at 52 bar.\"}\n```",
+  "parsed": {
+    "answer": 52,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge is marked in increments of 2 bar (since there are 5 subdivisions between 0 and 10), and the needle points slightly past the 50 mark, exactly at 52 bar."
+  },
+  "latency_s": 2.7984521000180393,
+  "cost_usd": 0.0005359,
+  "error": null
+}

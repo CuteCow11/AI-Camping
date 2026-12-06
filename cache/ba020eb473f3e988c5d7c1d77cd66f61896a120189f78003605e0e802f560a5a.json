@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 55,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points directly to the graduation mark halfway between 40 and 60, which is 55 kPa.\"\n}\n```",
+  "parsed": {
+    "answer": 55,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points directly to the graduation mark halfway between 40 and 60, which is 55 kPa."
+  },
+  "latency_s": 2.5506800001021475,
+  "cost_usd": 0.0008389999999999999,
+  "error": null
+}

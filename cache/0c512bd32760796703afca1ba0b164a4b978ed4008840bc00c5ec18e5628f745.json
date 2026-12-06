@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 160, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle is pointing directly at the 160 kPa mark.\"}\n```",
+  "parsed": {
+    "answer": 160,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle is pointing directly at the 160 kPa mark."
+  },
+  "latency_s": 2.2160662999376655,
+  "cost_usd": 0.0004659,
+  "error": null
+}

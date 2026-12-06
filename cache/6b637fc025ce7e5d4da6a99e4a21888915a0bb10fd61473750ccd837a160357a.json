@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 5.5, \"confidence\": 0.95, \"brief_reasoning\": \"The inner red ring measures in bar, and the needle is pointing halfway between 5 and 6, which is 5.5 bar.\"}\n```",
+  "parsed": {
+    "answer": 5.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The inner red ring measures in bar, and the needle is pointing halfway between 5 and 6, which is 5.5 bar."
+  },
+  "latency_s": 3.3691562998574227,
+  "cost_usd": 0.0005017999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 18, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing slightly below the 20 mark, consistent with a value of 18 PSI given the scale increments.\"}",
+  "parsed": {
+    "answer": 18,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing slightly below the 20 mark, consistent with a value of 18 PSI given the scale increments."
+  },
+  "latency_s": 3.4974779000040144,
+  "cost_usd": 0.00036949999999999993,
+  "error": null
+}

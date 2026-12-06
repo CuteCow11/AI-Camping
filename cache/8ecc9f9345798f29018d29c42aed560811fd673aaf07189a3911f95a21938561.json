@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 0.8,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge has major tick marks every 2 units (0, 2, 4...) with 5 subdivisions between them, making each tick mark equal to 0.4 bar. The needle points to the second tick mark past 0, which corresponds to 0.8 bar.\"\n}\n```",
+  "parsed": {
+    "answer": 0.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major tick marks every 2 units (0, 2, 4...) with 5 subdivisions between them, making each tick mark equal to 0.4 bar. The needle points to the second tick mark past 0, which corresponds to 0.8 bar."
+  },
+  "latency_s": 2.334194099996239,
+  "cost_usd": 0.0009264999999999999,
+  "error": null
+}

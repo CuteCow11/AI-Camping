@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 5, \"confidence\": 1.0, \"brief_reasoning\": \"There are four minor tick marks between each major increment of 20, meaning each interval represents 20 divided by 4, which is 5.\"}",
+  "parsed": {
+    "answer": 5,
+    "confidence": 1.0,
+    "brief_reasoning": "There are four minor tick marks between each major increment of 20, meaning each interval represents 20 divided by 4, which is 5."
+  },
+  "latency_s": 1.0205520000308752,
+  "cost_usd": 0.00037575,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 140, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing directly at the 140 mark on the outer ring (kPa), located halfway between 120 and 160.\"}\n```",
+  "parsed": {
+    "answer": 140,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing directly at the 140 mark on the outer ring (kPa), located halfway between 120 and 160."
+  },
+  "latency_s": 6.423250899882987,
+  "cost_usd": 0.0008398999999999999,
+  "error": null
+}

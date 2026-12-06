@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 2, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale ranges from 0 to 100 with 50 total intervals between the major markings (e.g., 10 intervals between 0 and 20), meaning each tick represents 2 units.\"}",
+  "parsed": {
+    "answer": 2,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale ranges from 0 to 100 with 50 total intervals between the major markings (e.g., 10 intervals between 0 and 20), meaning each tick represents 2 units."
+  },
+  "latency_s": 1.8381415999028832,
+  "cost_usd": 0.00039825,
+  "error": null
+}

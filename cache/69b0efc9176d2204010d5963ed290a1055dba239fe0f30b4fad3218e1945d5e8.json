@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"yes\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is clearly pointing into the red zone, which begins just after the 80 mark.\"}",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is clearly pointing into the red zone, which begins just after the 80 mark."
+  },
+  "latency_s": 3.2091143000870943,
+  "cost_usd": 0.0006357499999999999,
+  "error": null
+}

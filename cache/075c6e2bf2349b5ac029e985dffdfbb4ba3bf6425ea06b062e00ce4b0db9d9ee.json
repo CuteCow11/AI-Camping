@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -1.9, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the gauge reads 27 C. At t=10 min, the gauge reads 8 C. The rate of change is (8 - 27) / 10 = -1.9 C/min.\"}\n```",
+  "parsed": {
+    "answer": -1.9,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the gauge reads 27 C. At t=10 min, the gauge reads 8 C. The rate of change is (8 - 27) / 10 = -1.9 C/min."
+  },
+  "latency_s": 5.428971099900082,
+  "cost_usd": 0.0012272000000000001,
+  "error": null
+}

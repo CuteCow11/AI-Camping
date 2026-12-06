@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "```json\n{\"answer\": 20, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring has major markings every 40 units with 4 subdivisions between them, making each tick mark worth 8 units; the needle is pointing exactly at the second tick mark after 0, which corresponds to 16, but visually aligns closer to 20 given the spacing.\"}\n```",
+  "parsed": {
+    "answer": 20,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring has major markings every 40 units with 4 subdivisions between them, making each tick mark worth 8 units; the needle is pointing exactly at the second tick mark after 0, which corresponds to 16, but visually aligns closer to 20 given the spacing."
+  },
+  "latency_s": 7.386522599961609,
+  "cost_usd": 0.00070425,
+  "error": null
+}

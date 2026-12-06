@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 20, \"confidence\": 0.95, \"brief_reasoning\": \"The red needle clearly points directly to the 20 mark on the gauge dial.\"}\n```",
+  "parsed": {
+    "answer": 20,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle clearly points directly to the 20 mark on the gauge dial."
+  },
+  "latency_s": 2.0729018999263644,
+  "cost_usd": 0.0004684,
+  "error": null
+}

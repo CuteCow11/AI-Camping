@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -2.5, \"confidence\": 0.95, \"brief_reasoning\": \"The initial reading is 10 bar and the final reading is 0 bar over a 4-minute interval, resulting in a rate of (0 - 10) / 4 = -2.5 bar/min.\"}",
+  "parsed": {
+    "answer": -2.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The initial reading is 10 bar and the final reading is 0 bar over a 4-minute interval, resulting in a rate of (0 - 10) / 4 = -2.5 bar/min."
+  },
+  "latency_s": 11.528070700122043,
+  "cost_usd": 0.000959,
+  "error": null
+}

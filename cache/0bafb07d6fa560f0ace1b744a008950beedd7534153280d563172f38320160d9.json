@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -2.0, \"confidence\": 0.95, \"brief_reasoning\": \"The initial reading is 160 kPa and the final reading is 140 kPa over a 10-minute interval, resulting in a rate of (140-160)/10 = -2.0 kPa/min.\"}",
+  "parsed": {
+    "answer": -2.0,
+    "confidence": 0.95,
+    "brief_reasoning": "The initial reading is 160 kPa and the final reading is 140 kPa over a 10-minute interval, resulting in a rate of (140-160)/10 = -2.0 kPa/min."
+  },
+  "latency_s": 13.56529500009492,
+  "cost_usd": 0.00096675,
+  "error": null
+}

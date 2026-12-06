@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 155,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The outer ring points to approximately 43 m/s, which corresponds to roughly 155 km/h on the inner ring (since 43 m/s * 3.6 = 154.8 km/h).\"\n}\n```",
+  "parsed": {
+    "answer": 155,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring points to approximately 43 m/s, which corresponds to roughly 155 km/h on the inner ring (since 43 m/s * 3.6 = 154.8 km/h)."
+  },
+  "latency_s": 2.484140899963677,
+  "cost_usd": 0.0009105,
+  "error": null
+}

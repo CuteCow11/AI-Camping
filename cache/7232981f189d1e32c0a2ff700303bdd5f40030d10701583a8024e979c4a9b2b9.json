@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The primary scale (PSI) has major tick intervals of 20 (e.g., 0 to 20) with 10 minor subdivisions between them, so each minor tick represents 20 / 10 = 2 units.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The primary scale (PSI) has major tick intervals of 20 (e.g., 0 to 20) with 10 minor subdivisions between them, so each minor tick represents 20 / 10 = 2 units."
+  },
+  "latency_s": 13.23599989991635,
+  "cost_usd": 0.0005537,
+  "error": null
+}

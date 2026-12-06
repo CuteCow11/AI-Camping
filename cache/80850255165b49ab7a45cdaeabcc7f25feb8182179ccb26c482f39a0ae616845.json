@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 4, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has 5 subdivisions between 0 and 10, meaning each tick mark represents 2 units; the needle is pointing at the second tick mark after 0.\"}",
+  "parsed": {
+    "answer": 4,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has 5 subdivisions between 0 and 10, meaning each tick mark represents 2 units; the needle is pointing at the second tick mark after 0."
+  },
+  "latency_s": 11.417053000070155,
+  "cost_usd": 0.0006585,
+  "error": null
+}

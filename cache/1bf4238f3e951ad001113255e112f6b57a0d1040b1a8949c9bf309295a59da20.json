@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 800, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing directly at the 800 mark on the inner red ring (kPa).\"}\n```",
+  "parsed": {
+    "answer": 800,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing directly at the 800 mark on the inner red ring (kPa)."
+  },
+  "latency_s": 2.7402715000789613,
+  "cost_usd": 0.0004793,
+  "error": null
+}

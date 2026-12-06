@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -6.25, \"confidence\": 0.95, \"brief_reasoning\": \"The initial reading is 85 PSI and the final reading is 60 PSI over a 4-minute interval, resulting in a rate of (60-85)/4 = -6.25 PSI/min.\"}",
+  "parsed": {
+    "answer": -6.25,
+    "confidence": 0.95,
+    "brief_reasoning": "The initial reading is 85 PSI and the final reading is 60 PSI over a 4-minute interval, resulting in a rate of (60-85)/4 = -6.25 PSI/min."
+  },
+  "latency_s": 5.409931599861011,
+  "cost_usd": 0.0009605,
+  "error": null
+}

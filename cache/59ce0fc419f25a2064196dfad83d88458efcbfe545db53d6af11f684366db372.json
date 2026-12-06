@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_omni",
+  "litellm_id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "raw_text": "{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The primary scale has major divisions of 20, and between each major division (e.g., 0 to 20), there are 10 minor ticks, so each minor tick is 20/10 = 2.\"}",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The primary scale has major divisions of 20, and between each major division (e.g., 0 to 20), there are 10 minor ticks, so each minor tick is 20/10 = 2."
+  },
+  "latency_s": 5.371343499980867,
+  "cost_usd": 0.0,
+  "error": null
+}

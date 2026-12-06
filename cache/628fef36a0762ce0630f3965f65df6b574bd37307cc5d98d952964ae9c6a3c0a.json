@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 35, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle is pointing halfway between 30 and 40 bar, indicating a value of 35 bar.\"}\n```",
+  "parsed": {
+    "answer": 35,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle is pointing halfway between 30 and 40 bar, indicating a value of 35 bar."
+  },
+  "latency_s": 2.212282999884337,
+  "cost_usd": 0.0004883999999999999,
+  "error": null
+}

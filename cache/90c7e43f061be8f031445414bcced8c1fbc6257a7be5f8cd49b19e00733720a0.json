@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 37, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring measures in PSI, with major tick marks every 20 units and minor subdivisions every 2 units, and the needle points directly at the 37 PSI mark.\"}\n```",
+  "parsed": {
+    "answer": 37,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures in PSI, with major tick marks every 20 units and minor subdivisions every 2 units, and the needle points directly at the 37 PSI mark."
+  },
+  "latency_s": 1.9537881000433117,
+  "cost_usd": 0.0005193,
+  "error": null
+}

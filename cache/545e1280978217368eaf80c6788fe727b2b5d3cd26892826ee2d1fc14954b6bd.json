@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 235, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge reads RPM from 0 to 300, with major ticks every 50 units and minor ticks subdividing each 50 into 5 parts (each minor tick represents 10 units). The needle tip points slightly past 230, precisely at the tick mark for 235.\"}\n```",
+  "parsed": {
+    "answer": 235,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge reads RPM from 0 to 300, with major ticks every 50 units and minor ticks subdividing each 50 into 5 parts (each minor tick represents 10 units). The needle tip points slightly past 230, precisely at the tick mark for 235."
+  },
+  "latency_s": 11.444267200073227,
+  "cost_usd": 0.0009239999999999999,
+  "error": null
+}

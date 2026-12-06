@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"A\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge A is at 40 out of 80 (50%), Gauge B is at approximately 22 out of 60 (~36%), and Gauge C is at approximately 210 out of 300 (70%), wait let me re-evaluate C: max is 300, reading is around 210 which is 70%. Let's check A again: max is 80, reading is 40 (50%). Let's check C: needle is pointing at ~215 RPM out of 300, which is 215/300 = 71.6%. Let's re-verify C's max: the scale goes from 0 to 300, and the needle is near 215, meaning C is at a higher fraction (~71.7%) than A (50%) and B (~37%). Wait, let me look at C's scale carefully: 0, 50, 100, 150, 200, 250, 300. The needle points just past 200, around 215. 215/300 = 0.716. Wait, let's look at A: max is 80, needle is at 40, which is exactly 50%. Wait, let me re-read C: 0 at bottom left, 50, 100, 150 at top, 200, 250, 300 at bottom right. The needle is pointing to about 215-220. 220/300 = 73%. Wait, let me look at A again: max 80, needle at 40 (50%). Let's look at B: max 60, needle at 22 (36%). So C is highest fraction.\"}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge A is at 40 out of 80 (50%), Gauge B is at approximately 22 out of 60 (~36%), and Gauge C is at approximately 210 out of 300 (70%), wait let me re-evaluate C: max is 300, reading is around 210 which is 70%. Let's check A again: max is 80, reading is 40 (50%). Let's check C: needle is pointing at ~215 RPM out of 300, which is 215/300 = 71.6%. Let's re-verify C's max: the scale goes from 0 to 300, and the needle is near 215, meaning C is at a higher fraction (~71.7%) than A (50%) and B (~37%). Wait, let me look at C's scale carefully: 0, 50, 100, 150, 200, 250, 300. The needle points just past 200, around 215. 215/300 = 0.716. Wait, let's look at A: max is 80, needle is at 40, which is exactly 50%. Wait, let me re-read C: 0 at bottom left, 50, 100, 150 at top, 200, 250, 300 at bottom right. The needle is pointing to about 215-220. 220/300 = 73%. Wait, let me look at A again: max 80, needle at 40 (50%). Let's look at B: max 60, needle at 22 (36%). So C is highest fraction."
+  },
+  "latency_s": 3.0323240999132395,
+  "cost_usd": 0.0015093,
+  "error": null
+}

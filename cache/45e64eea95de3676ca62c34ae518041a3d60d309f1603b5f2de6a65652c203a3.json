@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 3.3, \"confidence\": 0.9, \"brief_reasoning\": \"The needle points slightly past the 3 mark on the inner scale, which is calibrated in bar, corresponding to approximately 3.3 bar.\"}",
+  "parsed": {
+    "answer": 3.3,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle points slightly past the 3 mark on the inner scale, which is calibrated in bar, corresponding to approximately 3.3 bar."
+  },
+  "latency_s": 3.8027165001258254,
+  "cost_usd": 0.00037475,
+  "error": null
+}

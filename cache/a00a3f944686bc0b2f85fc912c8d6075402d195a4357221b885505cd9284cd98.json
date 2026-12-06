@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"D\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge D is at approximately 230 out of 300 (77%), which is a higher fraction of its full scale than gauge A (~50%), gauge B (~20%), or gauge C (~40%).\"}",
+  "parsed": {
+    "answer": "D",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge D is at approximately 230 out of 300 (77%), which is a higher fraction of its full scale than gauge A (~50%), gauge B (~20%), or gauge C (~40%)."
+  },
+  "latency_s": 53.69972139992751,
+  "cost_usd": 0.00040849999999999995,
+  "error": null
+}

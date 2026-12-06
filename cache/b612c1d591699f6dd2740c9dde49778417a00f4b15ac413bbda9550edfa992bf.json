@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 1.4, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major intervals of 2 bar, with 5 subdivisions between each major mark, making each tick mark equal to 0.4 bar; the needle points to the tick mark just below 2 bar, which represents 1.4 bar.\"}\n```",
+  "parsed": {
+    "answer": 1.4,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major intervals of 2 bar, with 5 subdivisions between each major mark, making each tick mark equal to 0.4 bar; the needle points to the tick mark just below 2 bar, which represents 1.4 bar."
+  },
+  "latency_s": 2.4328193000983447,
+  "cost_usd": 0.0008889999999999999,
+  "error": null
+}

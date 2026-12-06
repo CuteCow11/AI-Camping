@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 4, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale ranges from 0 to 200 with 50 major intervals (0, 40, 80, 120, 160, 200), and there are 10 subdivisions between each major interval of 40, resulting in a step of 4 per tick.\"}",
+  "parsed": {
+    "answer": 4,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale ranges from 0 to 200 with 50 major intervals (0, 40, 80, 120, 160, 200), and there are 10 subdivisions between each major interval of 40, resulting in a step of 4 per tick."
+  },
+  "latency_s": 7.865604900056496,
+  "cost_usd": 0.00043275,
+  "error": null
+}

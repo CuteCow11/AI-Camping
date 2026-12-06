@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -2, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has 5 tick marks between 0 and -10, meaning each tick represents 2 units; the needle is pointing exactly at the first tick mark below 0.\"}",
+  "parsed": {
+    "answer": -2,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has 5 tick marks between 0 and -10, meaning each tick represents 2 units; the needle is pointing exactly at the first tick mark below 0."
+  },
+  "latency_s": 3.9310548999346793,
+  "cost_usd": 0.00066,
+  "error": null
+}

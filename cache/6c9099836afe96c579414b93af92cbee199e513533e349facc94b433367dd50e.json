@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_omni",
+  "litellm_id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 0.0, \"brief_reasoning\": \"No image provided, so the gauge needle value cannot be read.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 0.0,
+    "brief_reasoning": "No image provided, so the gauge needle value cannot be read."
+  },
+  "latency_s": 1.280038399854675,
+  "cost_usd": 0.0,
+  "error": null
+}

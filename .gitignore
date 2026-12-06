@@ -6,4 +6,9 @@ __pycache__/
 .ruff_cache/
 .env
 dist/
+!frontend/dist/
+!frontend/dist/**
 build/
+node_modules/
+samples/live_generated/
+*.mp4

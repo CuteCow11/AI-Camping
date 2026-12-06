@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The third dial is occluded by a dark circular obstruction, preventing an accurate reading.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The third dial is occluded by a dark circular obstruction, preventing an accurate reading."
+  },
+  "latency_s": 1.829032399924472,
+  "cost_usd": 0.00048549999999999993,
+  "error": null
+}

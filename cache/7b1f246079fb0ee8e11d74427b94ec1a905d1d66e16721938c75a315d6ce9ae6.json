@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"1000-10000\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle tip points past 1000 towards 10000 on the logarithmic scale.\"}\n```",
+  "parsed": {
+    "answer": "1000-10000",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip points past 1000 towards 10000 on the logarithmic scale."
+  },
+  "latency_s": 3.6031694000121206,
+  "cost_usd": 0.000503,
+  "error": null
+}

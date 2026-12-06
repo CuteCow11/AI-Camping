@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"C\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge A is at ~150/500 (30%), Gauge B is at ~55/120 (~46%), and Gauge C is at ~65/80 (~81%), making C the closest to its maximum.\"}",
+  "parsed": {
+    "answer": "C",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge A is at ~150/500 (30%), Gauge B is at ~55/120 (~46%), and Gauge C is at ~65/80 (~81%), making C the closest to its maximum."
+  },
+  "latency_s": 12.956414499785751,
+  "cost_usd": 0.00041549999999999996,
+  "error": null
+}

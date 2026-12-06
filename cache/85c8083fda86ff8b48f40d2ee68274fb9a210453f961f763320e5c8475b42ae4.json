@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A reads 100 out of 200 kPa (50%), Gauge B reads about 22 out of 60 bar (~36.7%), and Gauge C reads about 14 out of 16 bar (87.5%), making C the closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A reads 100 out of 200 kPa (50%), Gauge B reads about 22 out of 60 bar (~36.7%), and Gauge C reads about 14 out of 16 bar (87.5%), making C the closest to its maximum."
+  },
+  "latency_s": 2.238475500140339,
+  "cost_usd": 0.0005943,
+  "error": null
+}

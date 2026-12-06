@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -3, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing just below the 0 mark, aligning with approximately -3 on the scale.\"}\n```",
+  "parsed": {
+    "answer": -3,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing just below the 0 mark, aligning with approximately -3 on the scale."
+  },
+  "latency_s": 3.1284998999908566,
+  "cost_usd": 0.0004734,
+  "error": null
+}

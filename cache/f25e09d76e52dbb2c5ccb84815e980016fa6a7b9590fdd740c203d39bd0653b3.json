@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"A\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge A is at approximately 55 PSI out of 100 PSI (55%), gauge B is at roughly 145 kPa out of 200 kPa (72.5%), and gauge C is at about 11 bar out of 60 bar (18.3%), wait let me re-check gauge B: max is 200, needle is at ~145, fraction is 145/200 = 0.725; gauge A: max is 100, needle is at ~55, fraction is 55/100 = 0.55. Wait, let me look closer at gauge A: needle points to roughly 55. Gauge B: max is 200, needle is past 150 (around 160). Let me re-evaluate B: the major ticks are 0, 50, 100, 150, 200. The needle is pointing past 150, near 160, so 160/200 = 0.80. Gauge A: needle is at 55, 55/100 = 0.55. Wait, let me look at gauge A again: 0 to 100, needle is at 55. Gauge B: 0 to 200, needle is at ~160. So B is higher (0.80 vs 0.55).\"\n}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A is at approximately 55 PSI out of 100 PSI (55%), gauge B is at roughly 145 kPa out of 200 kPa (72.5%), and gauge C is at about 11 bar out of 60 bar (18.3%), wait let me re-check gauge B: max is 200, needle is at ~145, fraction is 145/200 = 0.725; gauge A: max is 100, needle is at ~55, fraction is 55/100 = 0.55. Wait, let me look closer at gauge A: needle points to roughly 55. Gauge B: max is 200, needle is past 150 (around 160). Let me re-evaluate B: the major ticks are 0, 50, 100, 150, 200. The needle is pointing past 150, near 160, so 160/200 = 0.80. Gauge A: needle is at 55, 55/100 = 0.55. Wait, let me look at gauge A again: 0 to 100, needle is at 55. Gauge B: 0 to 200, needle is at ~160. So B is higher (0.80 vs 0.55)."
+  },
+  "latency_s": 3.7797322999686003,
+  "cost_usd": 0.0012793,
+  "error": null
+}

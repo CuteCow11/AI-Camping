@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No image was provided to perform a visual inspection of the gauge needle position.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No image was provided to perform a visual inspection of the gauge needle position."
+  },
+  "latency_s": 0.9962412000168115,
+  "cost_usd": 0.00017999999999999998,
+  "error": null
+}

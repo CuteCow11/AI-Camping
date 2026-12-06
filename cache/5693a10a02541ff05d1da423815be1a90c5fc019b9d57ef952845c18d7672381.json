@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No image is provided to visually inspect the gauge and read the needle position.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No image is provided to visually inspect the gauge and read the needle position."
+  },
+  "latency_s": 0.6470683000516146,
+  "cost_usd": 0.0001472,
+  "error": null
+}

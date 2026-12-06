@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 0.8, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major markings every 2 units and 4 minor subdivisions between them, meaning each minor tick represents 0.4 bar; the needle is pointing at the second minor tick after 0.\"}",
+  "parsed": {
+    "answer": 0.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major markings every 2 units and 4 minor subdivisions between them, meaning each minor tick represents 0.4 bar; the needle is pointing at the second minor tick after 0."
+  },
+  "latency_s": 3.4360396000556648,
+  "cost_usd": 0.000669,
+  "error": null
+}

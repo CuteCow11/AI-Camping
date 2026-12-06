@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -2.4, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the gauge reads 52 PSI. At t=5 min, it reads 40 PSI. The rate of change is (40 - 52) / 5 = -12 / 5 = -2.4 PSI/min.\"}\n```",
+  "parsed": {
+    "answer": -2.4,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the gauge reads 52 PSI. At t=5 min, it reads 40 PSI. The rate of change is (40 - 52) / 5 = -12 / 5 = -2.4 PSI/min."
+  },
+  "latency_s": 10.972276899963617,
+  "cost_usd": 0.0009113,
+  "error": null
+}

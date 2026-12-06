@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 36, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to 10 m/s on the outer scale, which corresponds to 36 km/h on the inner scale (10 m/s * 3.6 = 36 km/h).\"}",
+  "parsed": {
+    "answer": 36,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to 10 m/s on the outer scale, which corresponds to 36 km/h on the inner scale (10 m/s * 3.6 = 36 km/h)."
+  },
+  "latency_s": 4.21555870003067,
+  "cost_usd": 0.00040224999999999994,
+  "error": null
+}

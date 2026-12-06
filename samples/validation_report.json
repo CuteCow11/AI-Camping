@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "total_items": 600,
+  "solvability_passed": 600,
+  "ocr_checked": 380,
+  "ocr_passed": 380,
+  "ocr_mean_recall": 0.9635854788486372,
+  "cv_solver": {
+    "checked": 76,
+    "correct": 67,
+    "agreement": 0.881578947368421
+  },
+  "mutations": {
+    "t1_accept_ref": true,
+    "t1_reject_off_by_one_tick": true,
+    "t2_accept_ref": true,
+    "t2_reject_wrong_ring": true,
+    "t2_reject_wrong_unit": true,
+    "t4_accept_ref": true,
+    "t4_reject_wrong_letter": true,
+    "t5_accept_ref": true,
+    "t5_reject_swapped_digits": true,
+    "image_mutant_ref_shift_exact": true,
+    "image_mutant_angle_shift_exact": true,
+    "image_mutant_mask_changed": true
+  },
+  "rejection_counts": {
+    "low_ocr_recall": 11
+  },
+  "rejected_examples": [
+    {
+      "id": "T1_0042",
+      "reason": "ocr recall 0.29 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0042_ocr0.png"
+    },
+    {
+      "id": "T1_0043",
+      "reason": "ocr recall 0.29 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0043_ocr0.png"
+    },
+    {
+      "id": "T1_0060",
+      "reason": "ocr recall 0.22 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0060_ocr0.png"
+    },
+    {
+      "id": "T1_0060",
+      "reason": "ocr recall 0.22 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0060_ocr1.png"
+    },
+    {
+      "id": "T1_0078",
+      "reason": "ocr recall 0.29 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0078_ocr0.png"
+    },
+    {
+      "id": "T1_0093",
+      "reason": "ocr recall 0.56 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T1_0093_ocr0.png"
+    },
+    {
+      "id": "T2_0039",
+      "reason": "ocr recall 0.25 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T2_0039_ocr0.png"
+    },
+    {
+      "id": "T2_0040",
+      "reason": "ocr recall 0.40 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T2_0040_ocr0.png"
+    },
+    {
+      "id": "T6_0041",
+      "reason": "ocr recall 0.22 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T6_0041_ocr0.png"
+    },
+    {
+      "id": "T6_0072",
+      "reason": "ocr recall 0.22 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T6_0072_ocr0.png"
+    },
+    {
+      "id": "T6_0097",
+      "reason": "ocr recall 0.57 below 0.60",
+      "image_path": "D:\\coding\\2026\\task2\\samples\\rejected\\T6_0097_ocr0.png"
+    }
+  ],
+  "audit_csv": "D:\\coding\\2026\\task2\\samples\\audit_sample.csv",
+  "dataset_hash": "a5243ca892ded7060738e77adf4ff0afbda24daa1f571a5ec8bc6e988753fe4c"
+}

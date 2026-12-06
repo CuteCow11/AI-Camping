@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 5, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing to the tick mark between 1 and 10 on the logarithmic scale, which corresponds to approximately 5 mbar.\"}",
+  "parsed": {
+    "answer": 5,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing to the tick mark between 1 and 10 on the logarithmic scale, which corresponds to approximately 5 mbar."
+  },
+  "latency_s": 4.804768299916759,
+  "cost_usd": 0.00037175,
+  "error": null
+}

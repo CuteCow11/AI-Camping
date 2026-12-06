@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The orange gauge needle points directly into the red zone near 300 RPM.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The orange gauge needle points directly into the red zone near 300 RPM."
+  },
+  "latency_s": 3.4342145000118762,
+  "cost_usd": 0.00048489999999999997,
+  "error": null
+}

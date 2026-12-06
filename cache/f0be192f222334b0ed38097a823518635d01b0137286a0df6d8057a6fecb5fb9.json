@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 3.4,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge is calibrated from 0 to 16 bar with major ticks every 2 bar and minor ticks every 0.4 bar; the red needle points clearly to the tick just below 3.6, which represents 3.4 bar.\"\n}\n```",
+  "parsed": {
+    "answer": 3.4,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge is calibrated from 0 to 16 bar with major ticks every 2 bar and minor ticks every 0.4 bar; the red needle points clearly to the tick just below 3.6, which represents 3.4 bar."
+  },
+  "latency_s": 5.145334400003776,
+  "cost_usd": 0.000909,
+  "error": null
+}

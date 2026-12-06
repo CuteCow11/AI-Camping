@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 0.2, \"confidence\": 1.0, \"brief_reasoning\": \"There are 10 minor tick intervals between each major increment of 2 units on the primary scale, so 2 divided by 10 equals 0.2.\"}",
+  "parsed": {
+    "answer": 0.2,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 10 minor tick intervals between each major increment of 2 units on the primary scale, so 2 divided by 10 equals 0.2."
+  },
+  "latency_s": 5.409160900162533,
+  "cost_usd": 0.00038324999999999996,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "```json\n{\"answer\": 1, \"confidence\": 0.6, \"brief_reasoning\": \"The gauge uses a logarithmic scale where the interval between 1 and 10 is divided into 9 segments by 8 minor ticks, representing unit increments of 1.\"}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 0.6,
+    "brief_reasoning": "The gauge uses a logarithmic scale where the interval between 1 and 10 is divided into 9 segments by 8 minor ticks, representing unit increments of 1."
+  },
+  "latency_s": 12.330288899829611,
+  "cost_usd": 0.0066645,
+  "error": null
+}

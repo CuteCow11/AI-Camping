@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"150-200\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle tip points to a value between 150 and 200 RPM.\"}\n```",
+  "parsed": {
+    "answer": "150-200",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip points to a value between 150 and 200 RPM."
+  },
+  "latency_s": 2.7564095999114215,
+  "cost_usd": 0.000488,
+  "error": null
+}

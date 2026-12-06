@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 0.9, \"brief_reasoning\": \"The gauge is logarithmic or non-linear with multiple ranges marked (0.1, 1, 10, 100), meaning the value of a minor tick division is not constant across the scale.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 0.9,
+    "brief_reasoning": "The gauge is logarithmic or non-linear with multiple ranges marked (0.1, 1, 10, 100), meaning the value of a minor tick division is not constant across the scale."
+  },
+  "latency_s": 4.977164899930358,
+  "cost_usd": 0.0005362,
+  "error": null
+}

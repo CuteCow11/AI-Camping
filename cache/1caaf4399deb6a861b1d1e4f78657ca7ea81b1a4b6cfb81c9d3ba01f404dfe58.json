@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 1,\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"Between major labeled marks like 0 and 10, there are 10 intervals, making each minor tick division equal to 1 PSI.\"\n}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 1.0,
+    "brief_reasoning": "Between major labeled marks like 0 and 10, there are 10 intervals, making each minor tick division equal to 1 PSI."
+  },
+  "latency_s": 3.500956099946052,
+  "cost_usd": 0.0005162,
+  "error": null
+}

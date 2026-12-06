@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing near 25 bar, which is well outside the red zone located on the right side of the gauge between roughly 38 and 58 bar.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing near 25 bar, which is well outside the red zone located on the right side of the gauge between roughly 38 and 58 bar."
+  },
+  "latency_s": 6.1838983001653105,
+  "cost_usd": 0.0005124,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 8.5, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing halfway between the 8 and 9 major tick marks on the outer ring, specifically at 8.5 bar.\"}\n```",
+  "parsed": {
+    "answer": 8.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing halfway between the 8 and 9 major tick marks on the outer ring, specifically at 8.5 bar."
+  },
+  "latency_s": 19.20563509990461,
+  "cost_usd": 0.0008299,
+  "error": null
+}

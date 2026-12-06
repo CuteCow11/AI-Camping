@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -1.0, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the pressure gauge reads approximately 6 bar, and at t=2 min, it reads approximately 4 bar, giving a rate of change of (4 - 6) / 2 = -1.0 bar/min.\"}\n```",
+  "parsed": {
+    "answer": -1.0,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the pressure gauge reads approximately 6 bar, and at t=2 min, it reads approximately 4 bar, giving a rate of change of (4 - 6) / 2 = -1.0 bar/min."
+  },
+  "latency_s": 7.776658300077543,
+  "cost_usd": 0.0008962999999999999,
+  "error": null
+}

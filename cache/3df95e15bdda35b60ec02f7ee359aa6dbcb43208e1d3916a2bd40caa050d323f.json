@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 3.0,\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"At t=0 min, the pressure is 50 bar. At t=5 min, the pressure is 65 bar. The signed rate of change is (65 - 50) / 5 = 15 / 5 = 3.0 bar/min.\"\n}\n```",
+  "parsed": {
+    "answer": 3.0,
+    "confidence": 1.0,
+    "brief_reasoning": "At t=0 min, the pressure is 50 bar. At t=5 min, the pressure is 65 bar. The signed rate of change is (65 - 50) / 5 = 15 / 5 = 3.0 bar/min."
+  },
+  "latency_s": 4.471038900082931,
+  "cost_usd": 0.0009338,
+  "error": null
+}

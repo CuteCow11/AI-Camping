@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 0.5,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Between labeled major ticks like 0 and 2, there are 4 spaces, meaning each minor tick division represents 0.5 bar.\"\n}\n```",
+  "parsed": {
+    "answer": 0.5,
+    "confidence": 0.95,
+    "brief_reasoning": "Between labeled major ticks like 0 and 2, there are 4 spaces, meaning each minor tick division represents 0.5 bar."
+  },
+  "latency_s": 2.517144300043583,
+  "cost_usd": 0.0005212,
+  "error": null
+}

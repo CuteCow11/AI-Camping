@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 18, \"confidence\": 0.95, \"brief_reasoning\": \"The yellow needle points clearly to the graduation just below the 20 PSI mark, specifically at 18 PSI based on the sub-divisions.\"}\n```",
+  "parsed": {
+    "answer": 18,
+    "confidence": 0.95,
+    "brief_reasoning": "The yellow needle points clearly to the graduation just below the 20 PSI mark, specifically at 18 PSI based on the sub-divisions."
+  },
+  "latency_s": 3.294415600132197,
+  "cost_usd": 0.0005009,
+  "error": null
+}

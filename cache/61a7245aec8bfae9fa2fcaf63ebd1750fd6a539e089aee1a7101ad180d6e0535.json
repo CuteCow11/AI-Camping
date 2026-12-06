@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No images were provided to read the gauge values at t=0 and t=5 minutes.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No images were provided to read the gauge values at t=0 and t=5 minutes."
+  },
+  "latency_s": 0.924580099992454,
+  "cost_usd": 0.000165,
+  "error": null
+}

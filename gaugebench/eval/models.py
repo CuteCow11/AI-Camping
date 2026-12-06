@@ -5,10 +5,13 @@ import base64
 import json
 import logging
 import os
+import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+
+os.environ.setdefault("LITELLM_LOCAL_MODEL_COST_MAP", "True")
 
 import litellm
 import yaml
@@ -25,6 +28,11 @@ class ModelSpec:
     litellm_id: str
     provider: str
     env_key: str
+    max_tokens: int | None = None
+    reasoning_effort: str | None = None
+    eval_limit: int | None = None
+    task_caps: dict[str, int] | None = None
+    eval_conditions: list[str] | None = None
 
 
 @dataclass(frozen=True)
@@ -48,6 +56,11 @@ def load_model_specs(config_path: Path) -> tuple[dict[str, Any], list[ModelSpec]
             litellm_id=entry["litellm_id"],
             provider=entry["provider"],
             env_key=entry["env_key"],
+            max_tokens=entry.get("max_tokens"),
+            reasoning_effort=entry.get("reasoning_effort"),
+            eval_limit=entry.get("eval_limit"),
+            task_caps=entry.get("task_caps"),
+            eval_conditions=entry.get("eval_conditions"),
         )
         for entry in raw["models"]
     ]
@@ -103,6 +116,20 @@ async def call_model_async(
     timeout_seconds: int = 60,
 ) -> ModelResponse:
     """Call a multimodal model via LiteLLM with exponential backoff and one JSON repair attempt."""
+    if spec.provider == "local_cv":
+        return ModelResponse(
+            model_name=spec.name,
+            litellm_id=spec.litellm_id,
+            raw_text='{"answer": "ok", "confidence": 1.0, "brief_reasoning": "local cv solver"}',
+            parsed={
+                "answer": "ok",
+                "confidence": 1.0,
+                "brief_reasoning": "local cv solver",
+            },
+            latency_s=0.0,
+            cost_usd=0.0,
+            error=None,
+        )
     if not os.environ.get(spec.env_key):
         return ModelResponse(
             model_name=spec.name,
@@ -120,6 +147,11 @@ async def call_model_async(
     latency_s = 0.0
     cost_usd = 0.0
 
+    effective_max_tokens = spec.max_tokens if spec.max_tokens is not None else max_tokens
+    extra_kwargs: dict[str, Any] = {}
+    if spec.reasoning_effort:
+        extra_kwargs["reasoning_effort"] = spec.reasoning_effort
+
     for attempt in range(max_retries):
         t0 = time.perf_counter()
         try:
@@ -127,8 +159,9 @@ async def call_model_async(
                 model=spec.litellm_id,
                 messages=messages,
                 temperature=temperature,
-                max_tokens=max_tokens,
+                max_tokens=effective_max_tokens,
                 timeout=timeout_seconds,
+                **extra_kwargs,
             )
             latency_s = time.perf_counter() - t0
             raw_text = (resp.choices[0].message.content or "").strip()
@@ -141,8 +174,19 @@ async def call_model_async(
         except Exception as exc:
             latency_s = time.perf_counter() - t0
             last_error = f"{type(exc).__name__}: {exc}"
+            # Daily quota exhaustion or billing caps will not clear during short backoff.
+            if (
+                "PerDay" in last_error
+                or "requires more credits" in last_error
+                or re.search(r"retry in \d+h", last_error, re.IGNORECASE)
+            ):
+                break
             if attempt < max_retries - 1:
-                await asyncio.sleep(2**attempt)
+                delay_match = re.search(r"retry in (\d+(?:\.\d+)?)s", last_error, re.IGNORECASE)
+                delay = (
+                    float(delay_match.group(1)) + 1.0 if delay_match else float(2 ** (attempt + 1))
+                )
+                await asyncio.sleep(min(delay, 30.0))
 
     if last_error:
         return ModelResponse(
@@ -174,8 +218,9 @@ async def call_model_async(
                 model=spec.litellm_id,
                 messages=repair_messages,
                 temperature=0.0,
-                max_tokens=max_tokens,
+                max_tokens=effective_max_tokens,
                 timeout=timeout_seconds,
+                **extra_kwargs,
             )
             latency_s += time.perf_counter() - t0
             repaired_text = (repair_resp.choices[0].message.content or "").strip()

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 25, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major ticks every 50 RPM with minor subdivisions. The needle points precisely to the midpoint between 0 and 50, which is 25 RPM.\"}\n```",
+  "parsed": {
+    "answer": 25,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major ticks every 50 RPM with minor subdivisions. The needle points precisely to the midpoint between 0 and 50, which is 25 RPM."
+  },
+  "latency_s": 7.269376399926841,
+  "cost_usd": 0.0008464999999999999,
+  "error": null
+}

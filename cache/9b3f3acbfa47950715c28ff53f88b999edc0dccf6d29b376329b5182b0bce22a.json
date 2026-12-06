@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -4.0, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min (first image), the gauge reads approximately 10 degrees C. At t=5 min (second image), the gauge reads approximately -10 degrees C, resulting in a rate of change of (-10 - 10) / 5 = -4 C/min.\"}\n```",
+  "parsed": {
+    "answer": -4.0,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min (first image), the gauge reads approximately 10 degrees C. At t=5 min (second image), the gauge reads approximately -10 degrees C, resulting in a rate of change of (-10 - 10) / 5 = -4 C/min."
+  },
+  "latency_s": 4.073207400040701,
+  "cost_usd": 0.0009212999999999999,
+  "error": null
+}

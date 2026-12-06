@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to approximately 74, which is in the normal operating range before the red zone starting around 85.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to approximately 74, which is in the normal operating range before the red zone starting around 85."
+  },
+  "latency_s": 2.7816949000116438,
+  "cost_usd": 0.0008204999999999999,
+  "error": null
+}

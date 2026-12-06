@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge C is at approximately 250/500 (50%), while A is ~20/80 (25%), B is ~60/200 (30%), D is ~75/100 (75%), and E is ~6/16 (37.5%); comparing the fractions, D is the closest to its maximum.\"}",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge C is at approximately 250/500 (50%), while A is ~20/80 (25%), B is ~60/200 (30%), D is ~75/100 (75%), and E is ~6/16 (37.5%); comparing the fractions, D is the closest to its maximum."
+  },
+  "latency_s": 4.095738200005144,
+  "cost_usd": 0.00046,
+  "error": null
+}

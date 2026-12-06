@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The primary scale (kPa) has major numbered marks at intervals of 40 (0, 40, 80, 120, 160, 200) with 20 subdivisions between 0 and 40, meaning each minor tick represents 2 units.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The primary scale (kPa) has major numbered marks at intervals of 40 (0, 40, 80, 120, 160, 200) with 20 subdivisions between 0 and 40, meaning each minor tick represents 2 units."
+  },
+  "latency_s": 1.7143412998411804,
+  "cost_usd": 0.0005836999999999999,
+  "error": null
+}

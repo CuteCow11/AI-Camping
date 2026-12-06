@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 23, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring measures m/s, and the red needle is pointing to the third tick mark past 20, which corresponds to 23 m/s.\"}\n```",
+  "parsed": {
+    "answer": 23,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures m/s, and the red needle is pointing to the third tick mark past 20, which corresponds to 23 m/s."
+  },
+  "latency_s": 8.410957400221378,
+  "cost_usd": 0.0005124,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to a value between 150 and 200 RPM, which is clearly outside the red zone that starts around 210 RPM.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to a value between 150 and 200 RPM, which is clearly outside the red zone that starts around 210 RPM."
+  },
+  "latency_s": 4.849877099972218,
+  "cost_usd": 0.0008404999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 8, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale goes from 0 to 40 with 5 intervals between them, meaning each tick represents 40 / 5 = 8 units.\"}",
+  "parsed": {
+    "answer": 8,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale goes from 0 to 40 with 5 intervals between them, meaning each tick represents 40 / 5 = 8 units."
+  },
+  "latency_s": 3.185110399965197,
+  "cost_usd": 0.00037725,
+  "error": null
+}

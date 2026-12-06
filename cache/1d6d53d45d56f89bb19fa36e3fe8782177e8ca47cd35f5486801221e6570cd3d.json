@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"98107\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading the dials from left to right following the alternating directions (CCW, CW, CCW, CW, CCW) yields 9, 8, 1, 0, and 7.\"}\n```",
+  "parsed": {
+    "answer": "98107",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading the dials from left to right following the alternating directions (CCW, CW, CCW, CW, CCW) yields 9, 8, 1, 0, and 7."
+  },
+  "latency_s": 4.4850309998728335,
+  "cost_usd": 0.0005555,
+  "error": null
+}

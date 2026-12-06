@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"C\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge C's needle is at approximately 7.5 out of a max of 16 bar, which is around 47%, but let's check the others: A is at ~180/300 (60%), B is at ~60/120 (50%), C is at ~7.5/16 (47%), D is at ~75/100 (75%), E is at ~230/500 (46%). Wait, D reads around 75 PSI out of 100 PSI (75%), making D the highest fraction. Let's re-verify D: the needle points to 75 on a 0-100 scale, which is 75%. Gauge A points to about 180 on a 300 scale (60%). Therefore, D is closest to its maximum.\"\n}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge C's needle is at approximately 7.5 out of a max of 16 bar, which is around 47%, but let's check the others: A is at ~180/300 (60%), B is at ~60/120 (50%), C is at ~7.5/16 (47%), D is at ~75/100 (75%), E is at ~230/500 (46%). Wait, D reads around 75 PSI out of 100 PSI (75%), making D the highest fraction. Let's re-verify D: the needle points to 75 on a 0-100 scale, which is 75%. Gauge A points to about 180 on a 300 scale (60%). Therefore, D is closest to its maximum."
+  },
+  "latency_s": 3.5015380000695586,
+  "cost_usd": 0.0009404999999999999,
+  "error": null
+}

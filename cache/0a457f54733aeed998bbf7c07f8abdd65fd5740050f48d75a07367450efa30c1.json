@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The gauge needle points to approximately 190 kPa, which clearly falls within the red zone spanning from about 165 to 210 kPa.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle points to approximately 190 kPa, which clearly falls within the red zone spanning from about 165 to 210 kPa."
+  },
+  "latency_s": 1.3081606000196189,
+  "cost_usd": 0.0008554999999999999,
+  "error": null
+}

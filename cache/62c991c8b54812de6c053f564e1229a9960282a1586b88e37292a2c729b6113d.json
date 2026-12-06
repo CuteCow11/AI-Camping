@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -20.0, \"confidence\": 1.0, \"brief_reasoning\": \"At t=0 min the gauge reads 120 kPa, and at t=2 min it reads 80 kPa, so the rate of change is (80 - 120) / 2 = -20 kPa/min.\"}\n```",
+  "parsed": {
+    "answer": -20.0,
+    "confidence": 1.0,
+    "brief_reasoning": "At t=0 min the gauge reads 120 kPa, and at t=2 min it reads 80 kPa, so the rate of change is (80 - 120) / 2 = -20 kPa/min."
+  },
+  "latency_s": 2.168194000143558,
+  "cost_usd": 0.0012269,
+  "error": null
+}

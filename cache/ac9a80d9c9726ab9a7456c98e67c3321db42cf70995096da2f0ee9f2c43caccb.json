@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge B reads approximately 70 PSI on a 100 PSI scale (~70% full scale), while A is ~25%, C is ~20%, and D is ~17% of their respective maximums.\"}",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B reads approximately 70 PSI on a 100 PSI scale (~70% full scale), while A is ~25%, C is ~20%, and D is ~17% of their respective maximums."
+  },
+  "latency_s": 15.493563199881464,
+  "cost_usd": 0.0,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 3000,\n  \"confidence\": 0.9,\n  \"brief_reasoning\": \"The red needle points to the logarithmic graduation between 1000 and 10000 Pa, specifically near the 3000 mark.\"\n}\n```",
+  "parsed": {
+    "answer": 3000,
+    "confidence": 0.9,
+    "brief_reasoning": "The red needle points to the logarithmic graduation between 1000 and 10000 Pa, specifically near the 3000 mark."
+  },
+  "latency_s": 7.234638300025836,
+  "cost_usd": 0.0005315,
+  "error": null
+}

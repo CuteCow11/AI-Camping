@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"B\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge B needle points past 400 mV towards 500 mV on a 0-500 mV scale (about 90% full scale), which is a higher fraction than the other gauges.\"\n}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B needle points past 400 mV towards 500 mV on a 0-500 mV scale (about 90% full scale), which is a higher fraction than the other gauges."
+  },
+  "latency_s": 2.698999600019306,
+  "cost_usd": 0.0005655,
+  "error": null
+}

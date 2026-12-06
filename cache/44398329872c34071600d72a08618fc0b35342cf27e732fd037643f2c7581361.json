@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge in the second image is partially occluded by a dark circular object, making it impossible to accurately read the pressure value.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge in the second image is partially occluded by a dark circular object, making it impossible to accurately read the pressure value."
+  },
+  "latency_s": 4.94528069999069,
+  "cost_usd": 0.000649,
+  "error": null
+}

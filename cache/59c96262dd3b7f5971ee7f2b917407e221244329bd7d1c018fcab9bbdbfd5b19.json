@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 5, \"confidence\": 1.0, \"brief_reasoning\": \"There are four minor tick marks between each major increment of 20, meaning there are five intervals, so 20 divided by 4 is not correct, but rather 20 divided by 4 intervals equals 5 per tick.\"}",
+  "parsed": {
+    "answer": 5,
+    "confidence": 1.0,
+    "brief_reasoning": "There are four minor tick marks between each major increment of 20, meaning there are five intervals, so 20 divided by 4 is not correct, but rather 20 divided by 4 intervals equals 5 per tick."
+  },
+  "latency_s": 5.785279299831018,
+  "cost_usd": 0.00040124999999999997,
+  "error": null
+}

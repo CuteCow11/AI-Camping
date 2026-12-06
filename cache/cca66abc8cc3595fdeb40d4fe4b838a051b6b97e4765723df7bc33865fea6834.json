@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -2.5, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the pressure is approximately 10 bar. At t=4 min, the pressure is approximately 0 bar (as seen clearly pointing to 0 in the zoomed crop). The rate of change is (0 - 10) / 4 = -2.5 bar/min.\"}\n```",
+  "parsed": {
+    "answer": -2.5,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the pressure is approximately 10 bar. At t=4 min, the pressure is approximately 0 bar (as seen clearly pointing to 0 in the zoomed crop). The rate of change is (0 - 10) / 4 = -2.5 bar/min."
+  },
+  "latency_s": 8.158672300167382,
+  "cost_usd": 0.0012569,
+  "error": null
+}

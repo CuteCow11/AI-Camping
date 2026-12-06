@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The orange gauge needle points to approximately 73, which is well below the red zone that starts around 85.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The orange gauge needle points to approximately 73, which is well below the red zone that starts around 85."
+  },
+  "latency_s": 2.1875938999000937,
+  "cost_usd": 0.00048489999999999997,
+  "error": null
+}

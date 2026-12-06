@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 0.1, \"confidence\": 0.95, \"brief_reasoning\": \"The orange needle is pointing directly at the 0.1 mark on the logarithmic scale.\"}\n```",
+  "parsed": {
+    "answer": 0.1,
+    "confidence": 0.95,
+    "brief_reasoning": "The orange needle is pointing directly at the 0.1 mark on the logarithmic scale."
+  },
+  "latency_s": 4.933928299928084,
+  "cost_usd": 0.00047400000000000003,
+  "error": null
+}

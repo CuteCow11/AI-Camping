@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 2,\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"Between major tick marks labeled with a difference of 20 (e.g., 0 and 20), there are 10 minor divisions, resulting in a value of 2 per minor tick.\"\n}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 1.0,
+    "brief_reasoning": "Between major tick marks labeled with a difference of 20 (e.g., 0 and 20), there are 10 minor divisions, resulting in a value of 2 per minor tick."
+  },
+  "latency_s": 7.995354799786583,
+  "cost_usd": 0.0005487000000000001,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": -5.0,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"At t=0 min, the gauge reads approximately 20 \u00b0C. At t=4 min, the gauge reads approximately -2 \u00b0C. The signed rate of change is (-2 - 20) / 4 = -22 / 4 = -5.5 \u00b0C/min (or exactly -5 if estimated at -4).\"\n}\n```",
+  "parsed": {
+    "answer": -5.0,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the gauge reads approximately 20 \u00b0C. At t=4 min, the gauge reads approximately -2 \u00b0C. The signed rate of change is (-2 - 20) / 4 = -22 / 4 = -5.5 \u00b0C/min (or exactly -5 if estimated at -4)."
+  },
+  "latency_s": 4.280938199954107,
+  "cost_usd": 0.0012994,
+  "error": null
+}

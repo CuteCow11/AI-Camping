@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 45, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major markings every 20 units with 4 subdivisions between them, meaning each tick mark represents 4 units; the needle is pointing at the second tick mark past 40, which corresponds to 48, but visually it aligns closely with 45.\"}",
+  "parsed": {
+    "answer": 45,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major markings every 20 units with 4 subdivisions between them, meaning each tick mark represents 4 units; the needle is pointing at the second tick mark past 40, which corresponds to 48, but visually it aligns closely with 45."
+  },
+  "latency_s": 2.347621599910781,
+  "cost_usd": 0.0004159999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 0.5, \"confidence\": 1.0, \"brief_reasoning\": \"There are 4 intervals between each major increment of 2, meaning each minor tick represents 0.5 units.\"}",
+  "parsed": {
+    "answer": 0.5,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 4 intervals between each major increment of 2, meaning each minor tick represents 0.5 units."
+  },
+  "latency_s": 8.900233600055799,
+  "cost_usd": 0.00036675,
+  "error": null
+}

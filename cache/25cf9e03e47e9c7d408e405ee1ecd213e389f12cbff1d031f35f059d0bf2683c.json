@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 3.8, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to the inner scale, which is marked in increments of 0.5 between the integers; the position corresponds to approximately 3.8 bar.\"}",
+  "parsed": {
+    "answer": 3.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the inner scale, which is marked in increments of 0.5 between the integers; the position corresponds to approximately 3.8 bar."
+  },
+  "latency_s": 1.419285599840805,
+  "cost_usd": 0.00038225,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to approximately 37, which is far away from the red zone located between roughly 70 and 115.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to approximately 37, which is far away from the red zone located between roughly 70 and 115."
+  },
+  "latency_s": 10.1694034000393,
+  "cost_usd": 0.0004974,
+  "error": null
+}

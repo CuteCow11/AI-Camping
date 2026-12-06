@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 8,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The red needle points to the tick mark just below 10, specifically at 8 L/min based on the subdivision of the scale between 0 and 10.\"\n}\n```",
+  "parsed": {
+    "answer": 8,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle points to the tick mark just below 10, specifically at 8 L/min based on the subdivision of the scale between 0 and 10."
+  },
+  "latency_s": 2.8407340000849217,
+  "cost_usd": 0.0008646,
+  "error": null
+}

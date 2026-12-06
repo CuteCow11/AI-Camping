@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_omni",
+  "litellm_id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle is positioned below 50 RPM, while the red zone starts at 200 RPM.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is positioned below 50 RPM, while the red zone starts at 200 RPM."
+  },
+  "latency_s": 7.301043000072241,
+  "cost_usd": 0.0,
+  "error": null
+}

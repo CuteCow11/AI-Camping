@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"80-120\", \"confidence\": 1.0, \"brief_reasoning\": \"The red needle tip is pointing between the major tick labels 80 and 120 on the outer scale.\"}\n```",
+  "parsed": {
+    "answer": "80-120",
+    "confidence": 1.0,
+    "brief_reasoning": "The red needle tip is pointing between the major tick labels 80 and 120 on the outer scale."
+  },
+  "latency_s": 1.6910882000811398,
+  "cost_usd": 0.0004955,
+  "error": null
+}

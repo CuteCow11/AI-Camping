@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"0.1-1\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle tip points to the upper-left quadrant, positioned between the major tick labels 0.1 and 1.\"\n}\n```",
+  "parsed": {
+    "answer": "0.1-1",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip points to the upper-left quadrant, positioned between the major tick labels 0.1 and 1."
+  },
+  "latency_s": 5.63075270014815,
+  "cost_usd": 0.000518,
+  "error": null
+}

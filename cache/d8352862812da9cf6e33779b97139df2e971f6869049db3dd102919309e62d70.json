@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 50,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to 14 m/s on the outer ring, which corresponds to 50.4 km/h on the inner ring (since 1 m/s = 3.6 km/h, 14 * 3.6 = 50.4, or looking at the inner ring directly where 0 is at bottom-left, 100 is at top, 200 is at bottom-right, the needle points exactly to 50).\"\n}\n```",
+  "parsed": {
+    "answer": 50,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to 14 m/s on the outer ring, which corresponds to 50.4 km/h on the inner ring (since 1 m/s = 3.6 km/h, 14 * 3.6 = 50.4, or looking at the inner ring directly where 0 is at bottom-left, 100 is at top, 200 is at bottom-right, the needle points exactly to 50)."
+  },
+  "latency_s": 12.415252699982375,
+  "cost_usd": 0.0010379999999999999,
+  "error": null
+}

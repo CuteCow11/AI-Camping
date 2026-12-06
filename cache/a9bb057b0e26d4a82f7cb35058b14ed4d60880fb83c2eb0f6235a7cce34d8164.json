@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The needle is pointing at approximately 11 bar, which is below the red zone that starts around 11.5 bar.\"\n}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing at approximately 11 bar, which is below the red zone that starts around 11.5 bar."
+  },
+  "latency_s": 4.773340799845755,
+  "cost_usd": 0.0008404999999999999,
+  "error": null
+}

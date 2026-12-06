@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 9, \"confidence\": 0.9, \"brief_reasoning\": \"The inner ring has major markings every 5 units with 5 subdivisions between them, making each small tick worth 1 unit; the needle points to the 4th tick after the 5 mark.\"}",
+  "parsed": {
+    "answer": 9,
+    "confidence": 0.9,
+    "brief_reasoning": "The inner ring has major markings every 5 units with 5 subdivisions between them, making each small tick worth 1 unit; the needle points to the 4th tick after the 5 mark."
+  },
+  "latency_s": 7.142577399965376,
+  "cost_usd": 0.00039,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 40, \"confidence\": 0.9, \"brief_reasoning\": \"The gauge has major increments of 50, and the needle is pointing to the second tick mark before 50, which corresponds to 40 given the spacing.\"}",
+  "parsed": {
+    "answer": 40,
+    "confidence": 0.9,
+    "brief_reasoning": "The gauge has major increments of 50, and the needle is pointing to the second tick mark before 50, which corresponds to 40 given the spacing."
+  },
+  "latency_s": 2.7864027998875827,
+  "cost_usd": 0.00038149999999999995,
+  "error": null
+}

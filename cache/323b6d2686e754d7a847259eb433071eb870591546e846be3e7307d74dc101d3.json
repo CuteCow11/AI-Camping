@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The blue gauge needle is pointing at approximately 180 RPM, which is well outside the red zone that starts around 220 RPM.\"\n}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The blue gauge needle is pointing at approximately 180 RPM, which is well outside the red zone that starts around 220 RPM."
+  },
+  "latency_s": 6.768219100078568,
+  "cost_usd": 0.0005174,
+  "error": null
+}

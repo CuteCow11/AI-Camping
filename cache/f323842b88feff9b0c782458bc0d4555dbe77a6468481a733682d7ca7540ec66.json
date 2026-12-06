@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -40, \"confidence\": 0.95, \"brief_reasoning\": \"The initial reading is approximately 200 RPM and the final reading is approximately 120 RPM, resulting in a change of -80 RPM over 2 minutes, which is -40 RPM/min.\"}",
+  "parsed": {
+    "answer": -40,
+    "confidence": 0.95,
+    "brief_reasoning": "The initial reading is approximately 200 RPM and the final reading is approximately 120 RPM, resulting in a change of -80 RPM over 2 minutes, which is -40 RPM/min."
+  },
+  "latency_s": 2.7197366999462247,
+  "cost_usd": 0.000953,
+  "error": null
+}

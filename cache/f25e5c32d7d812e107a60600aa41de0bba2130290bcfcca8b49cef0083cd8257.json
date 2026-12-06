@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The gauge needle is pointing to a value between 150 and 200, which is outside the red zone that begins at 200.\"}",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing to a value between 150 and 200, which is outside the red zone that begins at 200."
+  },
+  "latency_s": 5.1846749999094754,
+  "cost_usd": 0.0006537499999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"A\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A's needle is pointing near 200 kPa on a scale that maxes out around 220 kPa (entering the red zone), representing approximately 90% of its full scale, which is a higher fraction than B (~45%), C (~15%), or D (~15%).\"}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A's needle is pointing near 200 kPa on a scale that maxes out around 220 kPa (entering the red zone), representing approximately 90% of its full scale, which is a higher fraction than B (~45%), C (~15%), or D (~15%)."
+  },
+  "latency_s": 2.837398299947381,
+  "cost_usd": 0.0005949,
+  "error": null
+}

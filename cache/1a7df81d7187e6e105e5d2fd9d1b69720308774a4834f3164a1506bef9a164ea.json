@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_omni",
+  "litellm_id": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "raw_text": "{\"answer\": \"100\", \"confidence\": 0.95, \"brief_reasoning\": \"The needle in the first image points directly to the 100 mark on the scale.\"}",
+  "parsed": {
+    "answer": "100",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle in the first image points directly to the 100 mark on the scale."
+  },
+  "latency_s": 12.078560800058767,
+  "cost_usd": 0.0,
+  "error": null
+}

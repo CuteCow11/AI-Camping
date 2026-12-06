@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 27.5, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing past the 25 mark on the inner ring, approximately halfway to the next major division, indicating a value of 27.5.\"}",
+  "parsed": {
+    "answer": 27.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing past the 25 mark on the inner ring, approximately halfway to the next major division, indicating a value of 27.5."
+  },
+  "latency_s": 3.314166400115937,
+  "cost_usd": 0.0006595,
+  "error": null
+}

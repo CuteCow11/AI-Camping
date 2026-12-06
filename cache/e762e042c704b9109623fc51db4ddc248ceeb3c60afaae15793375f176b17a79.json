@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge B is pointing to approximately 80 out of its max of 120 (about 67%), which is a higher fraction of its full-scale max than any of the other clearly visible gauges.\"}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B is pointing to approximately 80 out of its max of 120 (about 67%), which is a higher fraction of its full-scale max than any of the other clearly visible gauges."
+  },
+  "latency_s": 4.680054500000551,
+  "cost_usd": 0.000543,
+  "error": null
+}

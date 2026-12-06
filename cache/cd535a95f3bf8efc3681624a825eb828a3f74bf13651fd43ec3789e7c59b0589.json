@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 10, \"confidence\": 1.0, \"brief_reasoning\": \"There are 5 intervals between the major markings (e.g., 0 to 50), so each minor tick represents 50 divided by 5, which is 10.\"}",
+  "parsed": {
+    "answer": 10,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 5 intervals between the major markings (e.g., 0 to 50), so each minor tick represents 50 divided by 5, which is 10."
+  },
+  "latency_s": 3.8635376999154687,
+  "cost_usd": 0.00038925,
+  "error": null
+}

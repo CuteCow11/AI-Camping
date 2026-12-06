@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"A\", \"confidence\": 0.99, \"brief_reasoning\": \"Gauge A reads approximately 46 PSI out of 100 PSI (46%), Gauge B reads 8 bar out of 16 bar (50%), and Gauge C reads around 65 L/min out of 100 max (65%). Wait, let me re-evaluate C: 0, 20, 40, 60, 80. The max is around 100. The needle for C is pointing at about 65 out of 100 (65%). Gauge B is at 8 out of 16 (50%). Gauge A is at around 45 out of 100 (45%). Let me look closer at C: 0 is bottom-left, 20 is mid-left, 40 is top, 60 is mid-right, 80 is bottom-right. The needle points horizontally to the right, which is slightly above 60, roughly 65 out of 100 max. Wait, let's check B: needle points straight up, which is 8 out of 16 (exactly 50%). Gauge A: needle is at roughly 45 out of 100 (45%). Gauge C: needle points to about 65, which is 65% of max (since full circle is about 100). Therefore C is closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.99,
+    "brief_reasoning": "Gauge A reads approximately 46 PSI out of 100 PSI (46%), Gauge B reads 8 bar out of 16 bar (50%), and Gauge C reads around 65 L/min out of 100 max (65%). Wait, let me re-evaluate C: 0, 20, 40, 60, 80. The max is around 100. The needle for C is pointing at about 65 out of 100 (65%). Gauge B is at 8 out of 16 (50%). Gauge A is at around 45 out of 100 (45%). Let me look closer at C: 0 is bottom-left, 20 is mid-left, 40 is top, 60 is mid-right, 80 is bottom-right. The needle points horizontally to the right, which is slightly above 60, roughly 65 out of 100 max. Wait, let's check B: needle points straight up, which is 8 out of 16 (exactly 50%). Gauge A: needle is at roughly 45 out of 100 (45%). Gauge C: needle points to about 65, which is 65% of max (since full circle is about 100). Therefore C is closest to its maximum."
+  },
+  "latency_s": 3.726409299997613,
+  "cost_usd": 0.0011968,
+  "error": null
+}

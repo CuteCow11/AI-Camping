@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 208, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge is marked in increments of 50, with smaller tick marks representing 5 units each (since there are 10 subdivisions between 150 and 200, each minor tick is 5 units). The needle is pointing past the 200 mark by about 3 small subdivisions, placing it around 208 RPM.\"}\n```",
+  "parsed": {
+    "answer": 208,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge is marked in increments of 50, with smaller tick marks representing 5 units each (since there are 10 subdivisions between 150 and 200, each minor tick is 5 units). The needle is pointing past the 200 mark by about 3 small subdivisions, placing it around 208 RPM."
+  },
+  "latency_s": 4.0741177999880165,
+  "cost_usd": 0.000944,
+  "error": null
+}

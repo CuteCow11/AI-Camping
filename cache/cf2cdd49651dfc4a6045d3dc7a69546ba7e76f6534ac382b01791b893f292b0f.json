@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale (PSI) goes from 0 to 100 with major labels every 20 units (0, 20, 40, 60, 80, 100). Between 0 and 20, there are 10 intervals, meaning each minor tick division represents 2 units.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale (PSI) goes from 0 to 100 with major labels every 20 units (0, 20, 40, 60, 80, 100). Between 0 and 20, there are 10 intervals, meaning each minor tick division represents 2 units."
+  },
+  "latency_s": 4.605683899950236,
+  "cost_usd": 0.0006012,
+  "error": null
+}

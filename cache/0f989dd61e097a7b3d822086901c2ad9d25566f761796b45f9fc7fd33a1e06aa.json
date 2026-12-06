@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"cannot_determine\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The tip of the gauge needle is occluded by a dark circular overlay.\"\n}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The tip of the gauge needle is occluded by a dark circular overlay."
+  },
+  "latency_s": 2.0641981000080705,
+  "cost_usd": 0.0004834,
+  "error": null
+}

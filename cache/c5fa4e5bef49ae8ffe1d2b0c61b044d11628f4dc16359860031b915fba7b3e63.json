@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing near 50 kPa, which is far from the red zone located around 160-200 kPa.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing near 50 kPa, which is far from the red zone located around 160-200 kPa."
+  },
+  "latency_s": 5.791438499931246,
+  "cost_usd": 0.0004948999999999999,
+  "error": null
+}

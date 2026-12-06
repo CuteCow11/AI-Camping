@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": -2.0, \"confidence\": 1.0, \"brief_reasoning\": \"The initial value at t=0 min is 10 bar, and the final value after 4 minutes is 2 bar. The rate of change is (2 - 10) / 4 = -2 bar/min.\"}\n```",
+  "parsed": {
+    "answer": -2.0,
+    "confidence": 1.0,
+    "brief_reasoning": "The initial value at t=0 min is 10 bar, and the final value after 4 minutes is 2 bar. The rate of change is (2 - 10) / 4 = -2 bar/min."
+  },
+  "latency_s": 12.592339699855074,
+  "cost_usd": 0.0008837999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 3.8, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to the fourth tick mark after 3 on the inner scale, which corresponds to 3.8 bar.\"}",
+  "parsed": {
+    "answer": 3.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the fourth tick mark after 3 on the inner scale, which corresponds to 3.8 bar."
+  },
+  "latency_s": 2.460635499795899,
+  "cost_usd": 0.00064575,
+  "error": null
+}

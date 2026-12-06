@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"B\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge B has its needle pointing near 75 on an 80 max scale (approx 94%), which is the highest fraction among all gauges.\"\n}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B has its needle pointing near 75 on an 80 max scale (approx 94%), which is the highest fraction among all gauges."
+  },
+  "latency_s": 3.6828758001793176,
+  "cost_usd": 0.000533,
+  "error": null
+}

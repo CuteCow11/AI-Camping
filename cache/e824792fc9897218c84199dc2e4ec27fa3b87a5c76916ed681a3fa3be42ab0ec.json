@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n    \"confidence\": 1.0,\n    \"brief_reasoning\": \"The needle tip clearly points into the red zone on the right side of the gauge, specifically near the 170-175 kPa mark.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip clearly points into the red zone on the right side of the gauge, specifically near the 170-175 kPa mark."
+  },
+  "latency_s": 4.04072879999876,
+  "cost_usd": 0.0008504999999999999,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"20-40\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle tip points to the region between the 20 and 40 major tick marks on the outer PSI scale.\"\n}\n```",
+  "parsed": {
+    "answer": "20-40",
+    "confidence": 0.95,
+    "brief_reasoning": "The needle tip points to the region between the 20 and 40 major tick marks on the outer PSI scale."
+  },
+  "latency_s": 2.6948390000034124,
+  "cost_usd": 0.000518,
+  "error": null
+}

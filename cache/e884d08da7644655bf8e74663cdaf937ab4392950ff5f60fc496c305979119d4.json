@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"A\",\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"Gauge A reads approximately 85 PSI out of a max of 100 PSI (85%), whereas B is at 40 out of ~95 (around 42%) and C is at 10 out of 16 (62.5%).\"\n}\n```",
+  "parsed": {
+    "answer": "A",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A reads approximately 85 PSI out of a max of 100 PSI (85%), whereas B is at 40 out of ~95 (around 42%) and C is at 10 out of 16 (62.5%)."
+  },
+  "latency_s": 1.8802358000539243,
+  "cost_usd": 0.0005993,
+  "error": null
+}

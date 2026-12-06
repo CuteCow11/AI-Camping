@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 25, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring (labeled kPa) shows major ticks at 0, 40, 80, 120, 160, 200 with smaller subdivisions; the needle tip points to the tick mark representing 25 kPa (located between 0 and 40, specifically at the second major subdivision or mark indicating 25).\" }\n```",
+  "parsed": {
+    "answer": 25,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring (labeled kPa) shows major ticks at 0, 40, 80, 120, 160, 200 with smaller subdivisions; the needle tip points to the tick mark representing 25 kPa (located between 0 and 40, specifically at the second major subdivision or mark indicating 25)."
+  },
+  "latency_s": 7.939897999865934,
+  "cost_usd": 0.0009473999999999999,
+  "error": null
+}

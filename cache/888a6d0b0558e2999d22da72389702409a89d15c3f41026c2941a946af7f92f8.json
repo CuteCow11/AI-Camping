@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"D\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge D is at approximately 85 PSI out of 100 max, which is around 0.85 of its full scale, higher than the fractional values of the other gauges.\"}\n```",
+  "parsed": {
+    "answer": "D",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge D is at approximately 85 PSI out of 100 max, which is around 0.85 of its full scale, higher than the fractional values of the other gauges."
+  },
+  "latency_s": 3.6801305001135916,
+  "cost_usd": 0.000533,
+  "error": null
+}

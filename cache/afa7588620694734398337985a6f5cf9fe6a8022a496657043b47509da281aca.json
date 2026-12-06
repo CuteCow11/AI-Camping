@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The tip of the blue gauge needle clearly points into the red zone, just past the 300 mark.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The tip of the blue gauge needle clearly points into the red zone, just past the 300 mark."
+  },
+  "latency_s": 8.388742599869147,
+  "cost_usd": 0.0008304999999999999,
+  "error": null
+}

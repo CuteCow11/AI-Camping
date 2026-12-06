@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"3934\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading each dial from left to right: the first dial is between 3 and 4 (pointing at 4, but since the next dial is near 0 and past 9, it is 3); the second dial is just past 9 (pointing near 0); the third dial is between 3 and 4 (pointing past 3); the fourth dial is pointing at 4.\"}\n```",
+  "parsed": {
+    "answer": "3934",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading each dial from left to right: the first dial is between 3 and 4 (pointing at 4, but since the next dial is near 0 and past 9, it is 3); the second dial is just past 9 (pointing near 0); the third dial is between 3 and 4 (pointing past 3); the fourth dial is pointing at 4."
+  },
+  "latency_s": 4.310615499969572,
+  "cost_usd": 0.0006529999999999999,
+  "error": null
+}

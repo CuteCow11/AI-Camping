@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge C is at approximately 75% of its range, which is a higher fraction than A (~35%), B (~35%), D (~40%), or E (~50%).\"}",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge C is at approximately 75% of its range, which is a higher fraction than A (~35%), B (~35%), D (~40%), or E (~50%)."
+  },
+  "latency_s": 3.9023512001149356,
+  "cost_usd": 0.000397,
+  "error": null
+}

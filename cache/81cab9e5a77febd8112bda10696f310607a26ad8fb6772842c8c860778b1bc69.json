@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2.5, \"confidence\": 0.95, \"brief_reasoning\": \"At t=0 min, the gauge reads 40 L/min. At t=4 min, the gauge reads 50 L/min. The rate of change is (50 - 40) / 4 = 2.5 L/min/min.\"}\n```",
+  "parsed": {
+    "answer": 2.5,
+    "confidence": 0.95,
+    "brief_reasoning": "At t=0 min, the gauge reads 40 L/min. At t=4 min, the gauge reads 50 L/min. The rate of change is (50 - 40) / 4 = 2.5 L/min/min."
+  },
+  "latency_s": 2.689175399951637,
+  "cost_usd": 0.0009119,
+  "error": null
+}

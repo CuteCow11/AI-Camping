@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 0.8, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing to the fourth tick mark between 0 and 2, and since there are 5 intervals between 0 and 2, each tick represents 0.4 bar.\"}",
+  "parsed": {
+    "answer": 0.8,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing to the fourth tick mark between 0 and 2, and since there are 5 intervals between 0 and 2, each tick represents 0.4 bar."
+  },
+  "latency_s": 1.985457800095901,
+  "cost_usd": 0.00038899999999999997,
+  "error": null
+}

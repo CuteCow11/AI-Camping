@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"The primary scale in L/min goes from 0 to 20 with 10 subdivisions between them, making each minor tick equal to 2 units.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "The primary scale in L/min goes from 0 to 20 with 10 subdivisions between them, making each minor tick equal to 2 units."
+  },
+  "latency_s": 3.794026100076735,
+  "cost_usd": 0.0005062,
+  "error": null
+}

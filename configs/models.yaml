@@ -1,24 +1,53 @@
 defaults:
   temperature: 0.0
-  max_tokens: 300
-  concurrency: 16
-  max_retries: 3
+  max_tokens: 1024
+  concurrency: 3
+  max_retries: 5
   timeout_seconds: 60
 
 models:
-  - name: claude
-    litellm_id: openrouter/anthropic/claude-sonnet-5.5
-    provider: openrouter
-    env_key: OPENROUTER_API_KEY
-  - name: gpt
-    litellm_id: openrouter/openai/gpt-5.4-mini
-    provider: openrouter
-    env_key: OPENROUTER_API_KEY
-  - name: gemini
-    litellm_id: gemini/gemini-3-flash-preview
+  - name: hybrid_cv
+    litellm_id: local/hybrid-cv-ocr-v1
+    provider: local_cv
+    env_key: ""
+    eval_limit: 120
+    eval_conditions:
+      - standard
+      - text_only
+  - name: gemini_35_lite
+    litellm_id: gemini/gemini-3.5-flash-lite
     provider: google
     env_key: GEMINI_API_KEY
-  - name: open_vlm
-    litellm_id: openrouter/qwen/qwen3-vl-235b-a22b-instruct
+    max_tokens: 1024
+    eval_limit: 180
+    task_caps:
+      T6: 15
+  - name: gemini_31_lite
+    litellm_id: gemini/gemini-3.1-flash-lite-preview
+    provider: google
+    env_key: GEMINI_API_KEY
+    max_tokens: 1024
+    eval_limit: 120
+  - name: gemini_31_ga
+    litellm_id: gemini/gemini-3.1-flash-lite
+    provider: google
+    env_key: GEMINI_API_KEY
+    max_tokens: 1024
+    eval_limit: 60
+    task_caps:
+      T5: 2
+      T6: 0
+  - name: nemotron_vl
+    litellm_id: openrouter/nvidia/nemotron-3.5-super-vl:free
     provider: openrouter
     env_key: OPENROUTER_API_KEY
+    max_tokens: 1024
+    eval_limit: 12
+    task_caps:
+      T3: 0
+      T5: 0
+      T6: 0
+    eval_conditions:
+      - standard
+      - text_only
+      - zoom

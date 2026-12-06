@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": -3.75, \"confidence\": 0.9, \"brief_reasoning\": \"The initial reading is 45 L/min and the final reading is 30 L/min over a 4-minute interval, resulting in a rate of change of (30-45)/4 = -3.75 L/min/min.\"}",
+  "parsed": {
+    "answer": -3.75,
+    "confidence": 0.9,
+    "brief_reasoning": "The initial reading is 45 L/min and the final reading is 30 L/min over a 4-minute interval, resulting in a rate of change of (30-45)/4 = -3.75 L/min/min."
+  },
+  "latency_s": 3.478103900095448,
+  "cost_usd": 0.0009714999999999999,
+  "error": null
+}

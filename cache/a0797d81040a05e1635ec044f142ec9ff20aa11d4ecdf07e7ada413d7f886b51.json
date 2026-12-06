@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 68,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge has major tick marks every 10 units (with numbers 60 and 70) and 5 smaller subdivisions between them, meaning each small tick represents 2 PSI. The yellow needle points to the fourth tick mark past 60, corresponding to 68 PSI.\"\n}\n```",
+  "parsed": {
+    "answer": 68,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major tick marks every 10 units (with numbers 60 and 70) and 5 smaller subdivisions between them, meaning each small tick represents 2 PSI. The yellow needle points to the fourth tick mark past 60, corresponding to 68 PSI."
+  },
+  "latency_s": 2.9101723001804203,
+  "cost_usd": 0.0009264999999999999,
+  "error": null
+}

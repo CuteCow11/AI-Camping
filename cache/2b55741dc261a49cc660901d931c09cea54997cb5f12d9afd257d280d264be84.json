@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"60-70\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is pointing between the 60 and 70 major tick marks on the gauge.\"}",
+  "parsed": {
+    "answer": "60-70",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is pointing between the 60 and 70 major tick marks on the gauge."
+  },
+  "latency_s": 3.0004838998429477,
+  "cost_usd": 0.00036675,
+  "error": null
+}

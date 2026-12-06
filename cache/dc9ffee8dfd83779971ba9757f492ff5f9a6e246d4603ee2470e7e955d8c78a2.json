@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"No image was provided to inspect the gauge needle.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "No image was provided to inspect the gauge needle."
+  },
+  "latency_s": 1.1719294998329133,
+  "cost_usd": 8.125e-05,
+  "error": null
+}

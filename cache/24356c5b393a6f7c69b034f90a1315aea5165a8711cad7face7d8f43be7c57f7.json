@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"120-140\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle tip is pointing between the 120 and 140 markings on the gauge.\"}",
+  "parsed": {
+    "answer": "120-140",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip is pointing between the 120 and 140 markings on the gauge."
+  },
+  "latency_s": 17.056792499963194,
+  "cost_usd": 0.00036974999999999996,
+  "error": null
+}

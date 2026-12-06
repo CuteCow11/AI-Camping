@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 51,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge needle points just past the 50 bar mark, precisely at the 51 bar graduation.\"\n}\n```",
+  "parsed": {
+    "answer": 51,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle points just past the 50 bar mark, precisely at the 51 bar graduation."
+  },
+  "latency_s": 2.8637073999270797,
+  "cost_usd": 0.0005009,
+  "error": null
+}

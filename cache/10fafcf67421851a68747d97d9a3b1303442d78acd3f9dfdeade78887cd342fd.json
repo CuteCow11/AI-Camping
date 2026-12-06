@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A reads approximately 24 out of 60 (40%), Gauge B reads approximately 260 out of 300 (86.7%), and Gauge C reads approximately 10 out of 16 (62.5%), making B closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A reads approximately 24 out of 60 (40%), Gauge B reads approximately 260 out of 300 (86.7%), and Gauge C reads approximately 10 out of 16 (62.5%), making B closest to its maximum."
+  },
+  "latency_s": 3.5691088000312448,
+  "cost_usd": 0.0005868,
+  "error": null
+}

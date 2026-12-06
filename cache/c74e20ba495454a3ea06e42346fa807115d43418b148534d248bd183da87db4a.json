@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"The inner ring is labeled in m/s, and the prompt asks for the value in km/h, but there is no km/h scale provided on the gauge.\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "The inner ring is labeled in m/s, and the prompt asks for the value in km/h, but there is no km/h scale provided on the gauge."
+  },
+  "latency_s": 5.855418800143525,
+  "cost_usd": 0.00065975,
+  "error": null
+}

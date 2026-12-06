@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 18, \"confidence\": 0.95, \"brief_reasoning\": \"The red needle tip points precisely to the 18 PSI mark, which is located four minor tick marks below 20 PSI (each major interval of 10 is divided into 5 units, so each tick represents 2 PSI).\"}\n```",
+  "parsed": {
+    "answer": 18,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle tip points precisely to the 18 PSI mark, which is located four minor tick marks below 20 PSI (each major interval of 10 is divided into 5 units, so each tick represents 2 PSI)."
+  },
+  "latency_s": 2.232223700033501,
+  "cost_usd": 0.000879,
+  "error": null
+}

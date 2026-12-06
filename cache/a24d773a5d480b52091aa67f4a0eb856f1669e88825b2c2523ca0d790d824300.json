@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"yes\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The tip of the red needle is clearly pointing within the red zone between approximately 180 and 200+ kPa.\"\n}\n```",
+  "parsed": {
+    "answer": "yes",
+    "confidence": 1.0,
+    "brief_reasoning": "The tip of the red needle is clearly pointing within the red zone between approximately 180 and 200+ kPa."
+  },
+  "latency_s": 6.5817525999154896,
+  "cost_usd": 0.0008404999999999999,
+  "error": null
+}

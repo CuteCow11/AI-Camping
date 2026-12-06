@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"100-1000\", \"confidence\": 1.0, \"brief_reasoning\": \"The red needle tip points to a position located between the major tick labels 100 and 1000 (going clockwise from 1 to 10 to 100 to 1000).\"}\n```",
+  "parsed": {
+    "answer": "100-1000",
+    "confidence": 1.0,
+    "brief_reasoning": "The red needle tip points to a position located between the major tick labels 100 and 1000 (going clockwise from 1 to 10 to 100 to 1000)."
+  },
+  "latency_s": 8.690622699912637,
+  "cost_usd": 0.0005555,
+  "error": null
+}

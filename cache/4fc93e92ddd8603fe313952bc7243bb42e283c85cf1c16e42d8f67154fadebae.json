@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 9, \"confidence\": 0.95, \"brief_reasoning\": \"The inner ring scale ranges from 0 to 25, and the needle is pointing just before the 10 mark, which corresponds to a value of 9.\"}",
+  "parsed": {
+    "answer": 9,
+    "confidence": 0.95,
+    "brief_reasoning": "The inner ring scale ranges from 0 to 25, and the needle is pointing just before the 10 mark, which corresponds to a value of 9."
+  },
+  "latency_s": 17.046906400006264,
+  "cost_usd": 0.000658,
+  "error": null
+}

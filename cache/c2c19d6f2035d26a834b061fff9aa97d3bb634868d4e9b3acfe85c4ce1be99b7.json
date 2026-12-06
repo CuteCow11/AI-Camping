@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 83, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge has major ticks every 10 units with 5 smaller subdivisions between them, making each minor tick worth 2 PSI; the needle points to the line 3 units past 80, indicating 83 PSI.\"}\n```",
+  "parsed": {
+    "answer": 83,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge has major ticks every 10 units with 5 smaller subdivisions between them, making each minor tick worth 2 PSI; the needle points to the line 3 units past 80, indicating 83 PSI."
+  },
+  "latency_s": 1.8272820001002401,
+  "cost_usd": 0.000874,
+  "error": null
+}

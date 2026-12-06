@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 0.2,\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"Between the major numbers 0 and 2, there are 10 minor tick divisions, meaning each tick represents 2 / 10 = 0.2 bar.\"\n}\n```",
+  "parsed": {
+    "answer": 0.2,
+    "confidence": 1.0,
+    "brief_reasoning": "Between the major numbers 0 and 2, there are 10 minor tick divisions, meaning each tick represents 2 / 10 = 0.2 bar."
+  },
+  "latency_s": 1.6074571998324245,
+  "cost_usd": 0.0005362,
+  "error": null
+}

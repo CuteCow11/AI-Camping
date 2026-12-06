@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 155, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is positioned halfway between the 150 mark (implied by the scale) and the 160 mark.\"}",
+  "parsed": {
+    "answer": 155,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is positioned halfway between the 150 mark (implied by the scale) and the 160 mark."
+  },
+  "latency_s": 2.017144199926406,
+  "cost_usd": 0.00037249999999999995,
+  "error": null
+}

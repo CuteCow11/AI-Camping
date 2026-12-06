@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 12,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to just past 10 on the inner ring (PSI), specifically at the second minor tick mark after 10, which represents 12 PSI.\"\n}\n```",
+  "parsed": {
+    "answer": 12,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to just past 10 on the inner ring (PSI), specifically at the second minor tick mark after 10, which represents 12 PSI."
+  },
+  "latency_s": 1.9604944998864084,
+  "cost_usd": 0.0005343,
+  "error": null
+}

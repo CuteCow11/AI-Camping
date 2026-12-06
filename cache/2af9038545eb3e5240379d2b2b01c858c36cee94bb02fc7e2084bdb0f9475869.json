@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"cannot_determine\", \"confidence\": 1.0, \"brief_reasoning\": \"This is a logarithmic scale gauge where the spacing and value of tick divisions vary non-linearly across decades, so a single numeric step value cannot be assigned.\"}\n```",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 1.0,
+    "brief_reasoning": "This is a logarithmic scale gauge where the spacing and value of tick divisions vary non-linearly across decades, so a single numeric step value cannot be assigned."
+  },
+  "latency_s": 1.1039410999510437,
+  "cost_usd": 0.0005062,
+  "error": null
+}

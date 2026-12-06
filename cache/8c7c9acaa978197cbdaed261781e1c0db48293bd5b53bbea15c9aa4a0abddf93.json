@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 250, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing to approximately 250 on the inner ring (kPa), positioned halfway between 200 and 400.\"}\n```",
+  "parsed": {
+    "answer": 250,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to approximately 250 on the inner ring (kPa), positioned halfway between 200 and 400."
+  },
+  "latency_s": 7.05249710008502,
+  "cost_usd": 0.0005043000000000001,
+  "error": null
+}

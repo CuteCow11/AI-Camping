@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge C's needle points near 50 on a 0-60 scale (approx 83%), which is a higher fraction of its maximum than the other gauges.\"}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge C's needle points near 50 on a 0-60 scale (approx 83%), which is a higher fraction of its maximum than the other gauges."
+  },
+  "latency_s": 6.887161899823695,
+  "cost_usd": 0.0005255,
+  "error": null
+}

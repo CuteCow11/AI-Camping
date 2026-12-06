@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"C\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge A reads roughly 45 out of 120 (37.5%), Gauge B reads about 285 out of 300 (95%), but wait, let's look closer: Gauge C reads around 125 out of 200 (62.5%), wait, gauge B max is 300 and needle is at about 285 which is 95%? Let's re-verify B: max is 300, needle is pointing down-right near 280-290, which is very close to 300. Wait, let's check C again: max is 200, needle is at around 125. Wait, let's re-read B's scale: 0 is at bottom, 50, 100, 150, 200, 250, 300 is at bottom right. The needle is pointing towards ~280 out of 300 (approx 93%). Gauge A: max 120, needle at ~45 (~38%). Gauge C: max 200, needle at ~125 (~62.5%). Thus, B is closest to its maximum.\"}\n```",
+  "parsed": {
+    "answer": "C",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge A reads roughly 45 out of 120 (37.5%), Gauge B reads about 285 out of 300 (95%), but wait, let's look closer: Gauge C reads around 125 out of 200 (62.5%), wait, gauge B max is 300 and needle is at about 285 which is 95%? Let's re-verify B: max is 300, needle is pointing down-right near 280-290, which is very close to 300. Wait, let's check C again: max is 200, needle is at around 125. Wait, let's re-read B's scale: 0 is at bottom, 50, 100, 150, 200, 250, 300 is at bottom right. The needle is pointing towards ~280 out of 300 (approx 93%). Gauge A: max 120, needle at ~45 (~38%). Gauge C: max 200, needle at ~125 (~62.5%). Thus, B is closest to its maximum."
+  },
+  "latency_s": 3.1621081000193954,
+  "cost_usd": 0.0011293,
+  "error": null
+}

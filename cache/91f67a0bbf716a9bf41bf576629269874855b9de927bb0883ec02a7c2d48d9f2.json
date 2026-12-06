@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 830, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points slightly past the 800 mark on the inner red ring (kPa), aligning roughly with 830 kPa based on the scale graduations.\"}\n```",
+  "parsed": {
+    "answer": 830,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points slightly past the 800 mark on the inner red ring (kPa), aligning roughly with 830 kPa based on the scale graduations."
+  },
+  "latency_s": 3.241945199901238,
+  "cost_usd": 0.0008448999999999999,
+  "error": null
+}

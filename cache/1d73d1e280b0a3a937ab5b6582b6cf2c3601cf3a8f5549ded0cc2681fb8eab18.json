@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"B\", \"confidence\": 1.0, \"brief_reasoning\": \"Gauge B is at approximately 260/300 (87%), while A is at 15/60 (25%), C is at 40/200 (20%), and D is at 250/500 (50%).\"}",
+  "parsed": {
+    "answer": "B",
+    "confidence": 1.0,
+    "brief_reasoning": "Gauge B is at approximately 260/300 (87%), while A is at 15/60 (25%), C is at 40/200 (20%), and D is at 250/500 (50%)."
+  },
+  "latency_s": 2.9063764000311494,
+  "cost_usd": 0.00042649999999999996,
+  "error": null
+}

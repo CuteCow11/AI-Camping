@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 4,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The gauge ranges from 0 to 60 bar with major divisions every 10 units and 5 minor subdivisions between each, meaning each tick mark represents 2 bar. The needle tip points to the second tick mark above 0, which corresponds to 4 bar.\"\n}\n```",
+  "parsed": {
+    "answer": 4,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge ranges from 0 to 60 bar with major divisions every 10 units and 5 minor subdivisions between each, meaning each tick mark represents 2 bar. The needle tip points to the second tick mark above 0, which corresponds to 4 bar."
+  },
+  "latency_s": 2.1650290999095887,
+  "cost_usd": 0.0009139999999999999,
+  "error": null
+}

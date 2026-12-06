@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 1, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing directly at the mark labeled '1' on the logarithmic scale.\"}",
+  "parsed": {
+    "answer": 1,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing directly at the mark labeled '1' on the logarithmic scale."
+  },
+  "latency_s": 5.027358900057152,
+  "cost_usd": 0.00035499999999999996,
+  "error": null
+}

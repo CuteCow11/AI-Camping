@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 100, \"confidence\": 1.0, \"brief_reasoning\": \"The gauge needle is pointing directly horizontally to the right, exactly at the 100 mark.\"}\n```",
+  "parsed": {
+    "answer": 100,
+    "confidence": 1.0,
+    "brief_reasoning": "The gauge needle is pointing directly horizontally to the right, exactly at the 100 mark."
+  },
+  "latency_s": 1.2828569998964667,
+  "cost_usd": 0.0004759,
+  "error": null
+}

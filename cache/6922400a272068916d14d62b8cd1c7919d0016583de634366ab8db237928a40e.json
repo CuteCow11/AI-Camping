@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"D\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge D is at approximately 75% of its full scale (150/200), which is a higher fraction than A (~50%), B (~40%), C (~30%), or E (~25%).\"}",
+  "parsed": {
+    "answer": "D",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge D is at approximately 75% of its full scale (150/200), which is a higher fraction than A (~50%), B (~40%), C (~30%), or E (~25%)."
+  },
+  "latency_s": 5.251536899944767,
+  "cost_usd": 0.00041049999999999995,
+  "error": null
+}

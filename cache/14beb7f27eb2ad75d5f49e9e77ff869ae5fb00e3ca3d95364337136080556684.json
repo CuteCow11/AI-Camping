@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"8594\", \"confidence\": 0.95, \"brief_reasoning\": \"Reading each dial from left to right: dial 1 (CW) is between 8 and 9 pointing to 8; dial 2 (CCW) is between 5 and 6 pointing to 5; dial 3 (CW) is between 9 and 0 pointing to 9; dial 4 (CCW) is between 4 and 5 pointing to 4.\"}\n```",
+  "parsed": {
+    "answer": "8594",
+    "confidence": 0.95,
+    "brief_reasoning": "Reading each dial from left to right: dial 1 (CW) is between 8 and 9 pointing to 8; dial 2 (CCW) is between 5 and 6 pointing to 5; dial 3 (CW) is between 9 and 0 pointing to 9; dial 4 (CCW) is between 4 and 5 pointing to 4."
+  },
+  "latency_s": 3.918333899928257,
+  "cost_usd": 0.0006529999999999999,
+  "error": null
+}

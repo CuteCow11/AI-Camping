@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 55, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle is pointing halfway between 50 and 60, at approximately 55 kPa.\"}\n```",
+  "parsed": {
+    "answer": 55,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle is pointing halfway between 50 and 60, at approximately 55 kPa."
+  },
+  "latency_s": 16.126268199877813,
+  "cost_usd": 0.0004809,
+  "error": null
+}

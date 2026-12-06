@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 140, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to the major tick mark labeled 140 on the outer ring (kPa).\"}\n```",
+  "parsed": {
+    "answer": 140,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the major tick mark labeled 140 on the outer ring (kPa)."
+  },
+  "latency_s": 16.906910799909383,
+  "cost_usd": 0.0004793,
+  "error": null
+}

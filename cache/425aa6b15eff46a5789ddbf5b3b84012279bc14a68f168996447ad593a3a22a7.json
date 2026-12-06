@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 3000,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle points to the third major division mark between 1000 and 10000 on the logarithmic scale, which corresponds to 3000 Pa.\"\n}\n```",
+  "parsed": {
+    "answer": 3000,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to the third major division mark between 1000 and 10000 on the logarithmic scale, which corresponds to 3000 Pa."
+  },
+  "latency_s": 8.231589499861002,
+  "cost_usd": 0.0008745999999999999,
+  "error": null
+}

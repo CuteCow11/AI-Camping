@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": \"10-20\",\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"The needle tip points to a value slightly above 15, positioned between the 10 and 20 tick labels.\"\n}\n```",
+  "parsed": {
+    "answer": "10-20",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle tip points to a value slightly above 15, positioned between the 10 and 20 tick labels."
+  },
+  "latency_s": 1.197799599962309,
+  "cost_usd": 0.000518,
+  "error": null
+}

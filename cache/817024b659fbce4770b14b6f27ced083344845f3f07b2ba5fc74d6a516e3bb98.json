@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 2.5, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge reading increased from 20 L/min to 30 L/min over 4 minutes, resulting in a rate of change of (30-20)/4 = 2.5 L/min/min.\"}",
+  "parsed": {
+    "answer": 2.5,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge reading increased from 20 L/min to 30 L/min over 4 minutes, resulting in a rate of change of (30-20)/4 = 2.5 L/min/min."
+  },
+  "latency_s": 4.362265900010243,
+  "cost_usd": 0.0006854999999999999,
+  "error": null
+}

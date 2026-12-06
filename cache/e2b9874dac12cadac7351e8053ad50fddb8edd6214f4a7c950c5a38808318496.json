@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 50, \"confidence\": 0.95, \"brief_reasoning\": \"The outer scale increments by 20 units per major mark, and the needle is pointing exactly halfway between the 40 and 60 marks.\"}",
+  "parsed": {
+    "answer": 50,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer scale increments by 20 units per major mark, and the needle is pointing exactly halfway between the 40 and 60 marks."
+  },
+  "latency_s": 6.153226400027052,
+  "cost_usd": 0.00037775,
+  "error": null
+}

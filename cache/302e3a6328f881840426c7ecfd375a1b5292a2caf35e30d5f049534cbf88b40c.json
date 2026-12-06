@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 22, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring is marked in increments of 10, with 5 subdivisions between each major mark, meaning each tick represents 2 m/s; the needle points to the first tick mark past 20.\"}",
+  "parsed": {
+    "answer": 22,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring is marked in increments of 10, with 5 subdivisions between each major mark, meaning each tick represents 2 m/s; the needle points to the first tick mark past 20."
+  },
+  "latency_s": 3.7104032000061125,
+  "cost_usd": 0.00039774999999999994,
+  "error": null
+}

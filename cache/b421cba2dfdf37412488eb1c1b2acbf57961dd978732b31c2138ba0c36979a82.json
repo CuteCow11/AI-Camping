@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"9035\", \"confidence\": 0.9, \"brief_reasoning\": \"The first dial (CW) is between 9 and 0, so it reads 9; the second (CCW) is between 0 and 1, so it reads 0; the third (CW) is between 3 and 4, so it reads 3; the fourth (CCW) is between 5 and 6, so it reads 5.\"}",
+  "parsed": {
+    "answer": "9035",
+    "confidence": 0.9,
+    "brief_reasoning": "The first dial (CW) is between 9 and 0, so it reads 9; the second (CCW) is between 0 and 1, so it reads 0; the third (CW) is between 3 and 4, so it reads 3; the fourth (CCW) is between 5 and 6, so it reads 5."
+  },
+  "latency_s": 2.882345899939537,
+  "cost_usd": 0.00046475,
+  "error": null
+}

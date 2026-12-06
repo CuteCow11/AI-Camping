@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing to approximately 50 kPa, which is well outside the red zone that begins at approximately 155 kPa.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing to approximately 50 kPa, which is well outside the red zone that begins at approximately 155 kPa."
+  },
+  "latency_s": 6.102401499869302,
+  "cost_usd": 0.0022505,
+  "error": null
+}

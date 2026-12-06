@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 36, \"confidence\": 0.95, \"brief_reasoning\": \"The outer ring measures PSI with major increments of 20 and minor ticks every 2 units; the needle points to the third tick before 40, which is 36 PSI.\"}\n```",
+  "parsed": {
+    "answer": 36,
+    "confidence": 0.95,
+    "brief_reasoning": "The outer ring measures PSI with major increments of 20 and minor ticks every 2 units; the needle points to the third tick before 40, which is 36 PSI."
+  },
+  "latency_s": 4.513527600094676,
+  "cost_usd": 0.0005243,
+  "error": null
+}

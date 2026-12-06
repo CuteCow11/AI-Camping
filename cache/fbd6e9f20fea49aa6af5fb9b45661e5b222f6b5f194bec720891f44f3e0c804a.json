@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 27, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points past the 25 mark on the inner scale, with each small tick representing 1 unit, placing it at 27.\"}",
+  "parsed": {
+    "answer": 27,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points past the 25 mark on the inner scale, with each small tick representing 1 unit, placing it at 27."
+  },
+  "latency_s": 2.2558355999644846,
+  "cost_usd": 0.0003765,
+  "error": null
+}

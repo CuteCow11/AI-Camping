@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 0.2, \"confidence\": 1.0, \"brief_reasoning\": \"There are 5 minor tick divisions between each major increment of 1 unit on the primary scale, so 1 divided by 5 equals 0.2.\"}",
+  "parsed": {
+    "answer": 0.2,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 5 minor tick divisions between each major increment of 1 unit on the primary scale, so 1 divided by 5 equals 0.2."
+  },
+  "latency_s": 2.196664199931547,
+  "cost_usd": 0.00038025,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 115, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points slightly past the 100 mark on the inner ring, which corresponds to 115 km/h based on the scale intervals.\"}",
+  "parsed": {
+    "answer": 115,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points slightly past the 100 mark on the inner ring, which corresponds to 115 km/h based on the scale intervals."
+  },
+  "latency_s": 4.302290100138634,
+  "cost_usd": 0.00038124999999999997,
+  "error": null
+}

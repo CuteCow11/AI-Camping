@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 235, \"confidence\": 0.95, \"brief_reasoning\": \"The needle is pointing between 200 and 250 RPM, specifically at the third tick mark past 200 (each major interval of 50 has 5 subdivisions of 10 units each, and the needle points to approximately 235).\"}\n```",
+  "parsed": {
+    "answer": 235,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing between 200 and 250 RPM, specifically at the third tick mark past 200 (each major interval of 50 has 5 subdivisions of 10 units each, and the needle points to approximately 235)."
+  },
+  "latency_s": 4.662954999832436,
+  "cost_usd": 0.0005709,
+  "error": null
+}

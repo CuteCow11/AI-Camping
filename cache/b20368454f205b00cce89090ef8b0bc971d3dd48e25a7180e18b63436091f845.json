@@ -1,0 +1,13 @@
+{
+  "model_name": "hybrid_cv",
+  "litellm_id": "local/hybrid-cv-ocr-v1",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 0.9, \"brief_reasoning\": \"pixel-only geometric rectification and annulus OCR\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 0.9,
+    "brief_reasoning": "pixel-only geometric rectification and annulus OCR"
+  },
+  "latency_s": 0.7382,
+  "cost_usd": 0.0,
+  "error": null
+}

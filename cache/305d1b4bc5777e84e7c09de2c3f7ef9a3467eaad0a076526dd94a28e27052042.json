@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": \"E\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge E is at approximately 100/120 (83%) of its scale, which is a higher fraction than the other gauges (A is ~50%, B is ~60%, C is ~15%, D is ~50%).\"}",
+  "parsed": {
+    "answer": "E",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge E is at approximately 100/120 (83%) of its scale, which is a higher fraction than the other gauges (A is ~50%, B is ~60%, C is ~15%, D is ~50%)."
+  },
+  "latency_s": 7.824502500006929,
+  "cost_usd": 0.00041949999999999995,
+  "error": null
+}

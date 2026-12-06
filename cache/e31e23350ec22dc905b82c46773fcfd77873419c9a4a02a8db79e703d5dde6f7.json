@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 200,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle is pointing to the tick mark representing 200 mbar, located just past the 100 label on the logarithmic scale.\"\n}\n```",
+  "parsed": {
+    "answer": 200,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing to the tick mark representing 200 mbar, located just past the 100 label on the logarithmic scale."
+  },
+  "latency_s": 11.372564299963415,
+  "cost_usd": 0.0008548999999999999,
+  "error": null
+}

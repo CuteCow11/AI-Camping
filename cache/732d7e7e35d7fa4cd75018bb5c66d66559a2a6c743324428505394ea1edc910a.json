@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 1,\n  \"confidence\": 1.0,\n  \"brief_reasoning\": \"Between major tick marks labeled with a difference of 10 (e.g., 20 and 30), there are 10 spaces, meaning each minor tick division represents 1 unit.\"\n}\n```",
+  "parsed": {
+    "answer": 1,
+    "confidence": 1.0,
+    "brief_reasoning": "Between major tick marks labeled with a difference of 10 (e.g., 20 and 30), there are 10 spaces, meaning each minor tick division represents 1 unit."
+  },
+  "latency_s": 4.286673599854112,
+  "cost_usd": 0.0005461999999999999,
+  "error": null
+}

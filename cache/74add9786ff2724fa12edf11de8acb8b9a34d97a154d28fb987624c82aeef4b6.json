@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": \"2589\", \"confidence\": 0.9, \"brief_reasoning\": \"The first dial is between 2 and 3 (2), the second is exactly on 5, the third is between 8 and 9 (8) because the fourth dial has not passed 0, and the fourth dial is just before 0 (9).\"}",
+  "parsed": {
+    "answer": "2589",
+    "confidence": 0.9,
+    "brief_reasoning": "The first dial is between 2 and 3 (2), the second is exactly on 5, the third is between 8 and 9 (8) because the fourth dial has not passed 0, and the fourth dial is just before 0 (9)."
+  },
+  "latency_s": 1.6551066001411527,
+  "cost_usd": 0.00042875,
+  "error": null
+}

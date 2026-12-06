@@ -1,0 +1,13 @@
+{
+  "model_name": "hybrid_cv",
+  "litellm_id": "local/hybrid-cv-ocr-v1",
+  "raw_text": "{\"answer\": \"cannot_determine\", \"confidence\": 0.0, \"brief_reasoning\": \"pixel-only CV+OCR solver requires an image\"}",
+  "parsed": {
+    "answer": "cannot_determine",
+    "confidence": 0.0,
+    "brief_reasoning": "pixel-only CV+OCR solver requires an image"
+  },
+  "latency_s": 0.0,
+  "cost_usd": 0.0,
+  "error": null
+}

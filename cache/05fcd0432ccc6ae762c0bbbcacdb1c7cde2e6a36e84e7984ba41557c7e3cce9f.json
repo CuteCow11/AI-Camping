@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 2, \"confidence\": 1.0, \"brief_reasoning\": \"There are 5 intervals between each major increment of 10, so 10 divided by 5 equals 2 per minor tick.\"}",
+  "parsed": {
+    "answer": 2,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 5 intervals between each major increment of 10, so 10 divided by 5 equals 2 per minor tick."
+  },
+  "latency_s": 2.6625925998669118,
+  "cost_usd": 0.00037125,
+  "error": null
+}

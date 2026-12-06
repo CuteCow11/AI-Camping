@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 15, \"confidence\": 0.9, \"brief_reasoning\": \"The needle is pointing past the 10 mark on the logarithmic scale, approximately halfway to the next major division, which corresponds to 15.\"}",
+  "parsed": {
+    "answer": 15,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle is pointing past the 10 mark on the logarithmic scale, approximately halfway to the next major division, which corresponds to 15."
+  },
+  "latency_s": 1.6274467001203448,
+  "cost_usd": 0.00037449999999999994,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 2, \"confidence\": 0.95, \"brief_reasoning\": \"Between the major tick marks 20 and 30, there are 5 intervals, which means each minor division represents (30 - 20) / 5 = 2 units.\"}\n```",
+  "parsed": {
+    "answer": 2,
+    "confidence": 0.95,
+    "brief_reasoning": "Between the major tick marks 20 and 30, there are 5 intervals, which means each minor division represents (30 - 20) / 5 = 2 units."
+  },
+  "latency_s": 9.454297499964014,
+  "cost_usd": 0.0005262,
+  "error": null
+}

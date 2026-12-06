@@ -1,0 +1,13 @@
+{
+  "model_name": "nemotron_vl",
+  "litellm_id": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "raw_text": "{\"answer\": \"B\", \"confidence\": 0.95, \"brief_reasoning\": \"Gauge B reads approximately 400 mV on a 0\u2013500 mV scale (80% of full scale), which is higher than A (~50%), C (~25%), D (~25%), and E (~25%).\"}",
+  "parsed": {
+    "answer": "B",
+    "confidence": 0.95,
+    "brief_reasoning": "Gauge B reads approximately 400 mV on a 0\u2013500 mV scale (80% of full scale), which is higher than A (~50%), C (~25%), D (~25%), and E (~25%)."
+  },
+  "latency_s": 14.835813499987125,
+  "cost_usd": 0.0,
+  "error": null
+}

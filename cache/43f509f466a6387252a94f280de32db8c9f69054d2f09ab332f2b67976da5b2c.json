@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 14.8, \"confidence\": 0.95, \"brief_reasoning\": \"The gauge needle points just past the 14 mark, aligning closely with 14.8 bar based on the tick spacing.\"}\n```",
+  "parsed": {
+    "answer": 14.8,
+    "confidence": 0.95,
+    "brief_reasoning": "The gauge needle points just past the 14 mark, aligning closely with 14.8 bar based on the tick spacing."
+  },
+  "latency_s": 3.056662700138986,
+  "cost_usd": 0.0004984,
+  "error": null
+}

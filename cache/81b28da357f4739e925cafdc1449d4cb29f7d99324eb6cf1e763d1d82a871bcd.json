@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 0.2, \"confidence\": 1.0, \"brief_reasoning\": \"The primary scale is in bar from 0 to 10, with major intervals of 2 units containing 10 subdivisions each, making each minor tick worth 0.2 bar.\"}\n```",
+  "parsed": {
+    "answer": 0.2,
+    "confidence": 1.0,
+    "brief_reasoning": "The primary scale is in bar from 0 to 10, with major intervals of 2 units containing 10 subdivisions each, making each minor tick worth 0.2 bar."
+  },
+  "latency_s": 6.372337500099093,
+  "cost_usd": 0.0005237,
+  "error": null
+}

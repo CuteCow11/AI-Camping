@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": -2,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The needle is pointing at the tick mark two units below 0, which corresponds to -2 C.\"\n}\n```",
+  "parsed": {
+    "answer": -2,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle is pointing at the tick mark two units below 0, which corresponds to -2 C."
+  },
+  "latency_s": 2.656599499983713,
+  "cost_usd": 0.0008265,
+  "error": null
+}

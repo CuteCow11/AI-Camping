@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 0, \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing directly at the 0 mark on the gauge.\"}",
+  "parsed": {
+    "answer": 0,
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing directly at the 0 mark on the gauge."
+  },
+  "latency_s": 3.3629088001325727,
+  "cost_usd": 0.000624,
+  "error": null
+}

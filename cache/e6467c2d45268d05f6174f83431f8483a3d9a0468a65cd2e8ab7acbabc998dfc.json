@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": \"no\", \"confidence\": 1.0, \"brief_reasoning\": \"The needle is pointing at approximately 60 PSI, which is in the normal black zone well away from the red zone located around 80-100 PSI.\"}\n```",
+  "parsed": {
+    "answer": "no",
+    "confidence": 1.0,
+    "brief_reasoning": "The needle is pointing at approximately 60 PSI, which is in the normal black zone well away from the red zone located around 80-100 PSI."
+  },
+  "latency_s": 3.426279400009662,
+  "cost_usd": 0.0008404999999999999,
+  "error": null
+}

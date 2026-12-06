@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_3_flash",
+  "litellm_id": "gemini/gemini-3-flash-preview",
+  "raw_text": "{\"answer\": \"logarithmic\", \"confidence\": 0.9, \"brief_reasoning\": \"The gauge uses a logarithmic scale where the value of minor ticks changes between major intervals (e.g., 0.1 between 0.1 and 1, and 1 between 1 and 10).\"}",
+  "parsed": {
+    "answer": "logarithmic",
+    "confidence": 0.9,
+    "brief_reasoning": "The gauge uses a logarithmic scale where the value of minor ticks changes between major intervals (e.g., 0.1 between 0.1 and 1, and 1 between 1 and 10)."
+  },
+  "latency_s": 2.127506999997422,
+  "cost_usd": 0.0007934999999999999,
+  "error": null
+}

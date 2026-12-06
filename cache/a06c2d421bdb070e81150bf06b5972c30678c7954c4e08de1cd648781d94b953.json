@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_lite",
+  "litellm_id": "gemini/gemini-3.1-flash-lite-preview",
+  "raw_text": "{\"answer\": 4, \"confidence\": 1.0, \"brief_reasoning\": \"There are 5 intervals between each major increment of 20 (e.g., between 0 and 20), so each minor tick represents 20 / 5 = 4 units.\"}",
+  "parsed": {
+    "answer": 4,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 5 intervals between each major increment of 20 (e.g., between 0 and 20), so each minor tick represents 20 / 5 = 4 units."
+  },
+  "latency_s": 3.1274743999820203,
+  "cost_usd": 0.00039075,
+  "error": null
+}

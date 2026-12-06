@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 3.3, \"confidence\": 0.9, \"brief_reasoning\": \"The needle points to the inner ring scale, which is marked in increments of 0.5 between the integers; the needle is positioned slightly past the 3 mark, approximately at 3.3 bar.\"}",
+  "parsed": {
+    "answer": 3.3,
+    "confidence": 0.9,
+    "brief_reasoning": "The needle points to the inner ring scale, which is marked in increments of 0.5 between the integers; the needle is positioned slightly past the 3 mark, approximately at 3.3 bar."
+  },
+  "latency_s": 4.0058983999770135,
+  "cost_usd": 0.00066975,
+  "error": null
+}

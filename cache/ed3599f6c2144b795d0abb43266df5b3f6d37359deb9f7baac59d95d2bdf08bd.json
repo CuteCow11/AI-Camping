@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\n  \"answer\": 100,\n  \"confidence\": 0.95,\n  \"brief_reasoning\": \"The red needle is pointing directly at the major tick mark labeled 100 on the logarithmic scale.\"\n}\n```",
+  "parsed": {
+    "answer": 100,
+    "confidence": 0.95,
+    "brief_reasoning": "The red needle is pointing directly at the major tick mark labeled 100 on the logarithmic scale."
+  },
+  "latency_s": 9.438329099910334,
+  "cost_usd": 0.0005015,
+  "error": null
+}

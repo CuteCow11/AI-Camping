@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_35_lite",
+  "litellm_id": "gemini/gemini-3.5-flash-lite",
+  "raw_text": "```json\n{\"answer\": 85, \"confidence\": 0.95, \"brief_reasoning\": \"The needle points to approximately 24 m/s on the outer ring, which corresponds to around 85 km/h on the inner red ring (between 50 and 100, slightly past halfway towards 100).\"}\n```",
+  "parsed": {
+    "answer": 85,
+    "confidence": 0.95,
+    "brief_reasoning": "The needle points to approximately 24 m/s on the outer ring, which corresponds to around 85 km/h on the inner red ring (between 50 and 100, slightly past halfway towards 100)."
+  },
+  "latency_s": 3.8897761998232454,
+  "cost_usd": 0.0005549,
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "model_name": "gemini_31_ga",
+  "litellm_id": "gemini/gemini-3.1-flash-lite",
+  "raw_text": "{\"answer\": 0.2, \"confidence\": 1.0, \"brief_reasoning\": \"There are 10 intervals between the major markings (e.g., between 0 and 2), so each minor tick represents 2 / 10 = 0.2 units.\"}",
+  "parsed": {
+    "answer": 0.2,
+    "confidence": 1.0,
+    "brief_reasoning": "There are 10 intervals between the major markings (e.g., between 0 and 2), so each minor tick represents 2 / 10 = 0.2 units."
+  },
+  "latency_s": 57.81555010005832,
+  "cost_usd": 0.00039075,
+  "error": null
+}
